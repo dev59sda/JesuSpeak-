@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Reflection - JesuSpeak</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<div class="card">
+
+  <button onclick="history.back()">⬅ Back</button>
+
+  <h2 class="section-title">📖 Daily Reflection</h2>
+
+  <h3 class="section-title">📖 Today's Saying</h3>
+  <div class="quote" id="reflectionQuote"></div>
+
+  <h3 class="section-title">💡 Meaning</h3>
+  <div class="meaning" id="reflectionMeaning"></div>
+
+  <h3 class="section-title">🙏 Prayer</h3>
+  <div class="prayer" id="reflectionPrayer"></div>
+
+  <br>
+
+  <button id="readChapterBtn">
+    📖 Read Full Chapter
+  </button>
+
+</div>
+
+<script>
+
+const quote = JSON.parse(localStorage.getItem("selectedQuote"));
+
+if (quote) {
+
+  document.getElementById("reflectionQuote").textContent =
+    quote.text;
+
+  document.getElementById("reflectionMeaning").textContent =
+    quote.meaning;
+
+  document.getElementById("reflectionPrayer").textContent =
+    quote.prayer;
+
+}
+
+</script>
+
+</body>
+</html>

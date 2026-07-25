@@ -1,0 +1,62 @@
+/* =========================================
+   Be Like Jesus - JesuSpeak
+========================================= */
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.container h1 {
+    text-align: center;
+    font-size: 2.3rem;
+    color: #D4AF37;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    max-width: 320px;
+    margin: 0 auto 25px;
+    text-align: center;
+    color: #cccccc;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.gospel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.book-card {
+    display: block;
+    text-decoration: none;
+    background: #1b1b1b;
+    border: 2px solid #D4AF37;
+    border-radius: 16px;
+    padding: 18px 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.book-card:hover,
+.book-card:active {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(212,175,55,0.25);
+}
+
+.book-card h2 {
+    color: #ffffff;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.book-card p {
+    color: #D4AF37;
+    font-size: 0.95rem;
+    margin: 0;
+    white-space: nowrap;
+}
+

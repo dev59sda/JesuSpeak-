@@ -1,0 +1,90 @@
+
+/* JesuSpeak Splash Screen */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #121212;
+    color: #D4AF37;
+    font-family: Arial, sans-serif;
+}
+
+.splash-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    width: 130px;
+    margin-bottom: 20px;
+    opacity: 0;
+    transform: scale(0.8);
+    animation: logoReveal 1.2s ease forwards;
+}
+h1 {
+    margin: 10px 0;
+    font-size: 2rem;
+    opacity: 0;
+    animation: textReveal 1s ease forwards;
+    animation-delay: .6s;
+}
+
+p {
+    color: #ddd;
+    margin-bottom: 30px;
+    opacity: 0;
+    animation: textReveal 1s ease forwards;
+    animation-delay: 1s;
+}
+
+.loader {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #444;
+    border-top: 4px solid #D4AF37;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+@keyframes logoReveal {
+
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+@keyframes textReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}

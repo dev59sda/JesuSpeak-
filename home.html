@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JesuSpeak</title>
+
+<link rel="manifest" href="manifest.json">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="app-container">
+
+<header class="app-header">
+
+<img src="assets/images/logo/logo.png"
+alt="JesuSpeak Logo"
+class="header-logo">
+
+<div class="header-text">
+<h1>JesuSpeak</h1>
+<p>Speak His Word. Live His Purpose.</p>
+</div>
+
+</header>
+
+<section class="today-card">
+
+<h2 class="today-title">
+Today's Saying
+</h2>
+
+<div
+id="quote"
+class="quote"
+onclick="openReflection()">
+
+<div class="quote-content">
+
+<p class="quote-text">
+"Love your enemies and pray for those who persecute you."
+</p>
+
+<p class="quote-reference">
+— Matthew 5:44
+</p>
+
+<p class="tap-hint">
+Tap to read today's reflection
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="feature-card"
+onclick="window.location.href='belikeJesus.html'">
+
+<div class="feature-content">
+<h3>Words of Jesus</h3>
+</div>
+
+<span class="arrow">›</span>
+
+</div>
+
+<div class="feature-card"
+onclick="continueReading()">
+
+<div class="feature-content">
+<h3>Continue Reading</h3>
+<p>Resume your last chapter</p>
+</div>
+
+<span class="arrow">›</span>
+
+</div>
+
+<div class="feature-card"
+onclick="window.location.href='books.html'">
+
+<div class="feature-content">
+<h3>Christian Books</h3>
+</div>
+
+<span class="arrow">›</span>
+
+</div>
+
+<div class="feature-card"
+onclick="viewFavorites()">
+
+<div class="feature-content">
+<h3>Favorites</h3>
+</div>
+
+<span class="arrow">›</span>
+
+</div>
+
+<div class="feature-card"
+onclick="window.open('YOUR_BOLDMISSION_WEBSITE_URL','_blank')">
+
+<div class="feature-content">
+<h3>BoldMission Global</h3>
+<p>Official Ministry Website</p>
+</div>
+
+<span class="arrow">›</span>
+
+</div>
+
+<div class="feature-card"
+onclick="showPopup()">
+
+<div class="feature-content">
+<h3>CyberMission Classroom</h3>
+</div>
+
+<span class="arrow">›</span>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-content">
+<h3>Daily Prayer</h3>
+</div>
+
+<span class="arrow">›</span>
+
+</div>
+
+</section>
+
+<div id="favoritesBox"
+style="display:none;margin-top:15px;">
+</div>
+
+<!-- Google Classroom Popup -->
+
+<div
+class="popup-overlay"
+id="popupOverlay">
+
+<div class="popup">
+
+<h3>Google Login Required</h3>
+
+<p>
+Make sure you are signed into your Google account before joining CyberMission Classroom.
+</p>
+
+<div class="popup-buttons">
+
+<button onclick="proceedToClassroom()">
+Proceed
+</button>
+
+<button onclick="closePopup()">
+Cancel
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="assets/data/quotes.js"></script>
+<script src="js/app.js"></script>
+
+</div>
+
+</body>
+</html>

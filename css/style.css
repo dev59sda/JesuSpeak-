@@ -1,0 +1,225 @@
+:root{
+  --primary-color:#c0392b;
+  --bg-light:#fff8f0;
+  --card-bg:#fff;
+  --text-dark:#333;
+  --text-medium:#555;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body {
+background:linear-gradient(to bottom,#050505,#111111);
+  font-family:"Segoe UI",sans-serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  min-height:100vh;
+  padding:1rem;
+  padding-bottom:85px;
+  overflow-x:hidden;
+}
+  
+
+ .card{
+    width:100%;
+    max-width:460px;
+
+    background:#151515;
+
+    padding:20px;
+
+    border:2px solid #D4AF37;
+    border-radius:24px;
+
+    box-sizing:border-box;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.60);
+}
+
+/* Premium Quote Card */
+
+.quote{
+  background:linear-gradient(135deg,#1c1c1c,#0f0f0f);
+  color:#fff;
+  border-left:5px solid #D4AF37;
+  border-radius:20px;
+  padding:24px;
+  margin:20px 0;
+  min-height:140px;
+  font-size:1.22rem;
+  line-height:1.8;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  box-shadow:0 12px 30px rgba(0,0,0,.35);
+  cursor:pointer;
+  transition:.3s;
+}
+
+.quote:hover{
+  transform:translateY(-3px);
+}
+
+.meaning{
+  font-size:1rem;
+  color:var(--text-medium);
+  margin:1rem 0;
+}
+
+.prayer{
+  font-style:italic;
+  color:var(--text-dark);
+  background:#f9f2e7;
+  padding:10px;
+  border-left:4px solid var(--primary-color);
+  margin:1rem 0;
+}
+
+button{
+  padding:10px 20px;
+  background:var(--primary-color);
+  color:#fff;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:1rem;
+  transition:.3s;
+}
+
+button:hover{
+  background:#a93226;
+}
+
+.card button{
+  width:100%;
+}
+
+.footer-buttons button{
+  width:auto;
+}
+
+.emoji-logo{
+  font-size:18px;
+}
+
+/* Popup */
+
+.popup-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.5);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  z-index:1000;
+}
+
+.popup{
+  background:#fff;
+  padding:20px;
+  border-radius:14px;
+  width:90%;
+  max-width:400px;
+  text-align:center;
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+.popup h3{
+  margin-bottom:10px;
+  color:var(--primary-color);
+}
+
+.popup p{
+  color:var(--text-medium);
+  margin-bottom:20px;
+}
+
+.popup-buttons{
+  display:flex;
+  gap:10px;
+}
+
+.popup-buttons button{
+  flex:1;
+}
+
+/* Bottom Navigation */
+
+.action-bar{
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+
+    display:flex;
+    gap:8px;
+
+    padding:8px 10px;
+
+    background:#111;
+    border-top:2px solid #D4AF37;
+
+    box-shadow:0 -5px 20px rgba(0,0,0,.35);
+
+    z-index:999;
+}
+
+
+.action-bar button{
+    flex:1;
+    height:42px;
+    background:#c0392b;
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    font-size:13px;
+    font-weight:600;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:0 10px;
+}
+
+.action-bar button:hover{
+  background:#a93226;
+}
+
+/* Search Results */
+
+.search-item{
+  padding:10px;
+  cursor:pointer;
+  border-radius:6px;
+}
+
+.search-item:hover{
+  background:#f0f8f0;
+}
+
+.selected{
+  background:#d4edda;
+  font-weight:bold;
+}
+
+/* Responsive */
+
+@media(max-width:480px){
+
+.card{
+  width:100%;
+  padding:18px;
+}
+
+.quote{
+  font-size:1.1rem;
+}
+
+}
