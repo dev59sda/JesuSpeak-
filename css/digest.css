@@ -1,0 +1,518 @@
+/* ==========================================
+   JESUSPEAK - TODAY'S DIGEST
+   Elegant • Gold • Seamless
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Inter","Segoe UI",sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:#ffffff;
+    overflow-x:hidden;
+}
+
+.container{
+    max-width:700px;
+    margin:0 auto;
+    padding:20px;
+    padding-bottom:95px;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:16px 0;
+    position:sticky;
+    top:0;
+    background:#0f0f0f;
+    z-index:100;
+    border-bottom:1px solid #222;
+}
+
+.title-wrap h1{
+    font-size:1.45rem;
+    font-weight:800;
+    color:#ffffff;
+}
+
+.subtitle{
+    text-align:center;
+    font-size:.72rem;
+    letter-spacing:2px;
+    color:#9c9c9c;
+    padding:12px 0 22px;
+}
+
+.icon-btn{
+    width:42px;
+    height:42px;
+    border:none;
+    background:none;
+    color:#ffffff;
+    font-size:22px;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.icon-btn:hover{
+    color:#FFD700;
+}
+
+/* ==========================================
+   VERSE HEADER
+========================================== */
+
+.quote-header{
+    text-align:center;
+    padding:20px 16px;
+}
+
+.verse-ref{
+    color:#FFD700;
+    font-size:.9rem;
+    font-weight:800;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+
+.verse-location{
+    color:#ffffff;
+    font-size:2rem;
+    font-weight:800;
+    margin-bottom:18px;
+}
+
+.verse-quote{
+    color:#e0e0e0;
+    font-size:1.15rem;
+    font-style:italic;
+    font-weight:700;
+    line-height:1.9;
+    text-align:left;
+    border-left:4px solid #FFD700;
+    padding-left:18px;
+}
+
+.section-divider{
+    height:1px;
+    background:#333;
+    margin:28px 0;
+}
+
+/* ==========================================
+   EXPOSITION
+========================================== */
+
+.digest-content{
+    padding:0 6px;
+}
+
+.digest-content p{
+    color:#e3e3e3;
+    font-size:var(--reader-font-size);
+    line-height:2;
+    margin-bottom:22px;
+    text-align:justify;
+}
+
+/* ==========================================
+   LIVE IT TODAY
+========================================== */
+
+.live-card{
+    margin:30px 0 18px;
+    padding:24px;
+    background:#1b1b1b;
+    border:1px solid #333;
+    border-radius:22px;
+    box-shadow:0 8px 18px rgba(0,0,0,.25);
+}
+
+.live-title{
+    text-align:center;
+    color:#FFD700;
+    font-size:1.2rem;
+    font-weight:800;
+    letter-spacing:2px;
+    margin-bottom:22px;
+}
+
+.live-points p{
+    color:#e5e5e5;
+    font-size:1rem;
+    line-height:1.9;
+    margin-bottom:18px;
+    padding-left:14px;
+    border-left:4px solid #FFD700;
+}
+
+/* ==========================================
+   READ FULL CHAPTER
+========================================== */
+
+.read-chapter-btn{
+
+    width:100%;
+    margin-top:26px;
+    padding:16px;
+
+    background:#FFD700;
+    color:#111111;
+
+    border:none;
+    border-radius:18px;
+
+    font-size:1rem;
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+.read-chapter-btn:hover{
+
+    background:#e6c200;
+
+}
+
+/* ==========================================
+   ACTION BUTTONS
+========================================== */
+
+.action-links{
+    margin-top:22px;
+    display:flex;
+    gap:10px;
+    background:#262626;
+    border-radius:18px;
+    padding:12px;
+}
+
+.action-links button{
+
+    flex:1;
+
+    padding:12px;
+
+    background:none;
+    border:none;
+
+    color:#FFD700;
+
+    border-radius:12px;
+
+    font-size:.95rem;
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+.action-links button:hover{
+
+    background:#333333;
+
+}
+
+/* ==========================================
+   BOTTOM NAVIGATION
+========================================== */
+
+.bottom-nav{
+
+    position:fixed;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    max-width:700px;
+    margin:auto;
+
+    height:68px;
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+
+    background:#1a1a1a;
+
+    border-top:1px solid #333;
+
+    border-radius:20px 20px 0 0;
+
+    box-shadow:0 -6px 18px rgba(0,0,0,.45);
+
+}
+
+.bottom-nav button{
+
+    background:none;
+    border:none;
+
+    color:#b5b5b5;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    gap:4px;
+
+    font-size:.72rem;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.bottom-nav button:hover{
+
+    color:#FFD700;
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:600px){
+
+    .container{
+
+        padding:16px;
+        padding-bottom:95px;
+
+    }
+
+    .title-wrap h1{
+
+        font-size:1.3rem;
+
+    }
+
+    .verse-location{
+
+        font-size:1.8rem;
+
+    }
+
+    .verse-quote{
+
+        font-size:1.08rem;
+
+    }
+
+    .digest-content p{
+
+        font-size:.98rem;
+
+    }
+
+    .live-card{
+
+        padding:20px;
+
+    }
+
+    .read-chapter-btn{
+
+        font-size:.95rem;
+
+    }
+
+}
+
+/* ==========================================
+   READING MODE
+========================================== */
+
+.reading-toolbar{
+
+    position:sticky;
+    top:80px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+
+    margin:0 0 22px;
+    padding:12px;
+
+    background:#151515;
+
+    border:1px solid #2d2d2d;
+    border-radius:18px;
+
+    z-index:90;
+
+}
+
+.reading-btn{
+
+    min-width:58px;
+    padding:10px 14px;
+
+    border:none;
+    border-radius:12px;
+
+    background:#222;
+    color:#FFD700;
+
+    font-size:.95rem;
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.reading-btn:hover{
+
+    background:#FFD700;
+    color:#111;
+
+}
+
+.reading-btn:active{
+
+    transform:scale(.96);
+
+}
+
+/* ==========================================
+   RESPONSIVE READING
+========================================== */
+
+#readingContainer{
+
+    overflow-x:hidden;
+
+}
+
+.digest-content,
+.live-points,
+.verse-quote{
+
+    overflow-wrap:break-word;
+    word-wrap:break-word;
+    word-break:normal;
+
+}
+
+.digest-content p,
+.live-points p{
+
+    max-width:100%;
+
+    white-space:normal;
+
+    overflow-wrap:break-word;
+
+    line-height:2;
+
+    transition:
+        font-size .25s,
+        line-height .25s;
+
+}
+
+/* ==========================================
+   FOCUS MODE
+========================================== */
+
+.focus-mode .header,
+.focus-mode .subtitle,
+.focus-mode .reading-toolbar,
+.focus-mode .bottom-nav,
+.focus-mode .action-links{
+
+    display:none;
+
+}
+
+.focus-mode .container{
+
+    max-width:900px;
+
+    padding-top:24px;
+    padding-bottom:40px;
+
+}
+
+.focus-mode .quote-header{
+
+    margin-top:0;
+
+}
+
+.focus-mode .digest-content p{
+
+    font-size:1.15rem;
+
+    line-height:2.2;
+
+}
+
+.focus-mode .live-card{
+
+    margin-top:30px;
+
+}
+
+/* ==========================================
+   LARGE SCREEN
+========================================== */
+
+@media (min-width:768px){
+
+    .digest-content p,
+    .live-points p{
+
+        font-size:1.08rem;
+
+        line-height:2.1;
+
+    }
+
+}
+
+/* ==========================================
+   SMALL SCREEN
+========================================== */
+
+@media (max-width:480px){
+
+    .reading-toolbar{
+
+        gap:6px;
+
+        padding:10px;
+
+    }
+
+    .reading-btn{
+
+        min-width:50px;
+
+        font-size:.88rem;
+
+        padding:9px 10px;
+
+    }
+
+}

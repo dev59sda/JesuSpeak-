@@ -1,5 +1,5 @@
 // JesuSpeak Splash Screen
 
-setTimeout(function () {
-    window.location.href = "home.html";
+setTimeout(() => {
+    window.location.replace("home.html");
 }, 2500);

@@ -1,59 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Chapter Reader | JesuSpeak</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/home.css">
-<link rel="stylesheet" href="css/responsive.css">
+    <title>Chapter | JesuSpeak</title>
+
+    <link rel="stylesheet" href="css/chapter.css">
 
 </head>
 
 <body>
 
-<div class="card">
+    <div class="container">
 
-<header class="app-header">
+        <!-- Header -->
+        <header class="app-header">
 
-<img src="assets/images/logo/logo.png"
-alt="JesuSpeak Logo"
-class="header-logo">
+            <img src="assets/images/logo/logo.png"
+                 alt="JesuSpeak Logo"
+                 class="header-logo">
 
-<div class="header-text">
-<h2>Matthew</h2>
-<p id="chapterHeader">Loading...</p>
-</div>
+            <div class="header-text">
 
-</header>
+                <h2 id="bookTitle">Loading...</h2>
 
-<h3 class="section-title" id="pageTitle">
-📖 Loading...
-</h3>
+                <p id="chapterTitle">Chapter</p>
 
-<div class="quote" style="text-align:left; display:block;">
+            </div>
 
-<h4 id="chapterTitle">Loading...</h4>
+        </header>
 
-<div id="chapterContent">
-Loading Scripture...
-</div>
+        <!-- Scripture Card -->
+        <section class="scripture-card">
 
-</div>
+            <h3 id="chapterHeading">
+                Loading Scripture...
+            </h3>
 
-<div class="action-bar">
-    <button id="prevBtn">◀ Previous</button>
-    <button onclick="window.scrollTo(0,0)">Top</button>
-    <button id="nextBtn">Next ▶</button>
-    <button onclick="saveFavorite()">Save</button>
-</div>
+            <div id="chapterContent">
+                Loading Scripture...
+            </div>
 
+        </section>
 
-</div>
+    </div>
 
-<script src="js/reader.js"></script>
+    <!-- Bottom Navigation -->
+    <div class="action-bar">
+
+        <button id="prevBtn">
+            ◀ Previous
+        </button>
+
+        <button onclick="history.back()">
+            Chapters
+        </button>
+
+        <button id="nextBtn">
+            Next ▶
+        </button>
+
+    </div>
+
+    <script src="js/reader.js"></script>
 
 </body>
+
 </html>

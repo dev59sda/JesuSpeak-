@@ -1,66 +1,108 @@
-const CACHE_NAME = "jesuspeak-cache-v3";
+/*====================================
+JESUSPEAK SERVICE WORKER V2.1
+====================================*/
+
+const CACHE_NAME = "jesuspeak-cache-v2.1";
 
 const urlsToCache = [
-  "/",
-  "/index.html",
-  "/home.html",
-  "/reader.html",
-  "/reflection.html",
-  "/belikeJesus.html",
-  
-  
 
-  "/manifest.json",
-  "/service-worker.js",
+    "/",
+    "index.html",
+    "home.html",
+    "belikeJesus.html",
+    "books.html",
+    "reflection.html",
+    "chapter.html",
 
-  "/css/style.css",
-  "/css/home.css",
-  "/css/responsive.css",
-  "/css/splash.css",
+    "manifest.json",
 
-  "/js/app.js",
-  "/js/home.js",
-  "/js/reader.js",
-  "/js/slider.js",
-  "/js/splash.js",
+    "css/style.css",
+    "css/home.css",
+    "css/responsive.css",
+    "css/reader.css",
 
-  "/assets/data/quotes.js",
-  "/assets/data/matthew.json",
-"/assets/data/mark.json",
-"/assets/data/luke.json",
-"/assets/data/john.json",
-  
+    "js/home.js",
+    "js/scriptureEngine.js",
+    "js/favorites.js",
+    "js/search.js",
+    "js/reader.js",
+
+    "assets/data/quotes.js",
+    "assets/data/source/Matthew.json",
+    "assets/data/source/Mark.json",
+    "assets/data/source/Luke.json",
+    "assets/data/source/John.json",
+
+    "assets/images/logo/logo.png"
 ];
 
-// Install
+
+/* Install */
+
 self.addEventListener("install", event => {
-  event.waitUntil(
-    caches.open(CACHE_NAME)
-      .then(cache => cache.addAll(urlsToCache))
-      .then(() => self.skipWaiting())
-  );
-});
 
-// Activate
-self.addEventListener("activate", event => {
-  event.waitUntil(
-    caches.keys().then(keys =>
-      Promise.all(
-        keys.map(key => {
-          if (key !== CACHE_NAME) {
-            return caches.delete(key);
-          }
+    event.waitUntil(
+
+        caches.open(CACHE_NAME)
+
+        .then(cache => {
+
+            return cache.addAll(urlsToCache);
+
         })
-      )
-    ).then(() => self.clients.claim())
-  );
+
+    );
+
+    self.skipWaiting();
+
 });
 
-// Fetch
+
+/* Activate */
+
+self.addEventListener("activate", event => {
+
+    event.waitUntil(
+
+        caches.keys().then(keys => {
+
+            return Promise.all(
+
+                keys.map(key => {
+
+                    if (key !== CACHE_NAME) {
+
+                        return caches.delete(key);
+
+                    }
+
+                })
+
+            );
+
+        })
+
+    );
+
+    self.clients.claim();
+
+});
+
+
+/* Fetch */
+
 self.addEventListener("fetch", event => {
-  event.respondWith(
-    caches.match(event.request).then(response => {
-      return response || fetch(event.request);
-    })
-  );
+
+    event.respondWith(
+
+        caches.match(event.request)
+
+        .then(response => {
+
+            return response || fetch(event.request);
+
+        })
+
+    );
+
 });

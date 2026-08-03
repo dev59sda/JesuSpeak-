@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Today's Digest | JesuSpeak</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/digest.css">
+<link rel="stylesheet" href="css/reading.css">
+<link rel="stylesheet" href="css/responsive.css">
+  
+</head>
+
+<body>
+
+
+  <div class="container" id="readingContainer">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <button class="icon-btn back-btn"
+                onclick="history.back()">
+            ←
+        </button>
+
+        <div class="title-wrap">
+            <h1>Today's Digest</h1>
+        </div>
+
+        <button class="icon-btn share-btn"
+                onclick="shareDigest()">
+            ↗
+        </button>
+
+    </header>
+
+<p class="subtitle">
+    THE TRUTH. EXPLAINED. APPLIED.
+</p>
+
+<!-- READING TOOLBAR -->
+
+<section class="reading-toolbar">
+
+    <button
+        class="reading-btn"
+        onclick="decreaseFont()">
+
+        A−
+
+    </button>
+
+    <button
+        class="reading-btn"
+        onclick="resetFont()">
+
+        A
+
+    </button>
+
+    <button
+        class="reading-btn"
+        onclick="increaseFont()">
+
+        A+
+
+    </button>
+
+    <button
+        class="reading-btn"
+        onclick="toggleFocusMode()">
+
+        ⛶ Focus
+
+    </button>
+
+</section>
+
+  
+
+    <!-- DIGEST HEADER -->
+
+    <section class="quote-header">
+
+        <h2 class="verse-ref">
+            TODAY'S DIGEST
+        </h2>
+
+        <h3 class="verse-location"
+            id="verseLocation">
+            Loading...
+        </h3>
+
+        <p class="verse-quote"
+           id="verseQuote">
+        </p>
+
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- EXPOSITION -->
+
+    <section class="digest-content"
+         id="exposition"
+         tabindex="0">
+
+</section>
+             
+
+    <!-- LIVE IT TODAY -->
+
+    <section class="live-card">
+
+        <h3 class="live-title">
+            LIVE IT TODAY
+        </h3>
+
+        <div class="live-points"
+             id="livePoints">
+
+        </div>
+
+        <!-- READ FULL CHAPTER -->
+
+        <button id="readChapterBtn"
+                class="read-chapter-btn">
+
+            📖 Read Full Chapter
+
+        </button>
+
+        <!-- ACTIONS -->
+
+        <div class="action-links">
+
+            <button onclick="saveDigest()">
+
+                ⭐ SAVE
+
+            </button>
+
+            <button onclick="addNote()">
+
+                📝 NOTE
+
+            </button>
+
+            <button onclick="shareDigest()">
+
+                ↗ SHARE
+
+            </button>
+
+        </div>
+
+    </section>
+
+</div>
+
+<!-- BOTTOM NAVIGATION -->
+
+<nav class="bottom-nav">
+
+    <button onclick="window.location.href='home.html'">
+
+        🏠 Home
+
+    </button>
+
+    <button onclick="window.location.href='reader.html'">
+
+        📖 Word
+
+    </button>
+
+    <button onclick="window.location.href='favorites.html'">
+
+        ❤️ Favorites
+
+    </button>
+
+    <button onclick="alert('Coming Soon')">
+
+        🌍 Bold
+
+    </button>
+
+    <button onclick="alert('Coming Soon')">
+
+        👥 Cyber
+
+    </button>
+
+</nav>
+
+<!-- DATA -->
+
+<script src="assets/data/digests.js"></script>
+
+<!-- ENGINE -->
+
+<script src="js/digestEngine.js"></script>
+<script src="js/reading.js"></script>
+
+</body>
+</html>

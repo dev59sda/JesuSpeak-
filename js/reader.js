@@ -8,55 +8,54 @@ async function loadChapter() {
 
         const chapterNumber = parseInt(params.get("chapter") || "1");
 
-        const response = await fetch("assets/data/" + book + ".json");
+        const response = await fetch(
+            "assets/data/source/" + book + ".json"
+        );
 
         if (!response.ok) {
-            throw new Error("Cannot load: assets/data/" + book + ".json");
+            throw new Error("Cannot load " + book + ".json");
         }
 
         const bible = await response.json();
 
-        const chapter = bible.chapters[chapterNumber];
+        // Get the requested chapter
+        const chapter = bible.chapters[String(chapterNumber)];
 
         if (!chapter) {
             throw new Error("Chapter " + chapterNumber + " not found.");
         }
 
-        // Save current reading position
+        // Save reading position
         localStorage.setItem("lastBook", book);
         localStorage.setItem("lastChapter", chapterNumber);
 
-        document.querySelector(".header-text h2").textContent =
+        // Header
+        document.getElementById("bookTitle").textContent =
             bible.book;
 
-        document.getElementById("chapterHeader").textContent =
+        document.getElementById("chapterTitle").textContent =
             "Chapter " + chapterNumber;
 
-        document.getElementById("pageTitle").textContent =
-            "📖 " + bible.book + " Chapter " + chapterNumber;
-
-        document.getElementById("chapterTitle").textContent =
+        document.getElementById("chapterHeading").textContent =
             chapter.title;
 
+        // Display verses
         let html = "";
 
         chapter.verses.forEach(function (verse) {
 
-            html +=
-                "<p><strong>" +
-                verse.verse +
-                "</strong> " +
-                verse.text +
-                "</p>";
+            html += `
+                <p class="verse">
+                    <span class="verse-number">${verse.verse}</span>
+                    ${verse.text}
+                </p>
+            `;
 
         });
 
         document.getElementById("chapterContent").innerHTML = html;
 
-        // ----------------------------
-        // Previous / Next Navigation
-        // ----------------------------
-
+        // Total chapters
         const totalChapters = {
             matthew: 28,
             mark: 16,
@@ -66,13 +65,12 @@ async function loadChapter() {
 
         const maxChapter = totalChapters[book];
 
+        // Previous button
         const prevBtn = document.getElementById("prevBtn");
-        const nextBtn = document.getElementById("nextBtn");
-
-        prevBtn.disabled = false;
-        nextBtn.disabled = false;
 
         if (chapterNumber > 1) {
+
+            prevBtn.disabled = false;
 
             prevBtn.onclick = function () {
 
@@ -90,7 +88,12 @@ async function loadChapter() {
 
         }
 
+        // Next button
+        const nextBtn = document.getElementById("nextBtn");
+
         if (chapterNumber < maxChapter) {
+
+            nextBtn.disabled = false;
 
             nextBtn.onclick = function () {
 
@@ -110,12 +113,12 @@ async function loadChapter() {
 
     } catch (error) {
 
-        document.getElementById("chapterTitle").textContent = "Error";
+        console.error(error);
+
+        document.getElementById("chapterHeading").textContent = "Error";
 
         document.getElementById("chapterContent").innerHTML =
             "<p>" + error.message + "</p>";
-
-        console.error(error);
 
     }
 

@@ -1,128 +1,278 @@
-/* JesuSpeak Reader Page */
+/* ==========================================
+   JESUSPEAK
+   GOSPEL READER
+   Seamless • Bold • Gold
+========================================== */
 
-.reader-card {
-    max-width: 900px;
-    margin: 30px auto;
-    padding: 25px;
-    text-align: center;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-/* Reader title */
-
-.reader-card h2 {
-    color: #D4AF37;
-    font-size: 28px;
-    margin-bottom: 10px;
+body{
+    background:#0f0f0f;
+    color:#ffffff;
+    font-family:"Inter","Segoe UI",sans-serif;
+    line-height:1.6;
+    overflow-x:hidden;
 }
 
-/* Instruction text */
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
 
-.tap-hint {
-    color: #d3d3d3;
-    margin-bottom: 25px;
+.container{
+    max-width:700px;
+    margin:0 auto;
+    padding:20px 16px 100px;
 }
 
+/* ==========================================
+   HEADER
+========================================== */
 
-/* Gospel selection grid */
-
-.gospel-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+.app-header{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    padding-bottom:12px;
+    margin-bottom:18px;
+    border-bottom:1px solid #333;
 }
 
-
-/* Gospel cards */
-
-.gospel-card {
-
-    background: #1b1b1b;
-    border: 1px solid #D4AF37;
-    border-radius: 15px;
-
-    padding: 25px 15px;
-
-    text-decoration: none;
-    color: white;
-
-    transition: 0.3s ease;
-
+.header-logo{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+    flex-shrink:0;
 }
 
-
-.gospel-card h3 {
-
-    color: #D4AF37;
-    margin-bottom: 10px;
-
+.header-text{
+    flex:1;
 }
 
-
-.gospel-card p {
-
-    color: #d3d3d3;
-    font-size: 14px;
-
+.header-text h2{
+    color:#FFD700;
+    font-size:2rem;
+    font-weight:800;
+    margin-bottom:4px;
 }
 
-
-/* Hover effect */
-
-.gospel-card:hover {
-
-    transform: translateY(-5px);
-    background: #252525;
-
+.header-text p{
+    color:#cfcfcf;
+    font-size:1rem;
 }
 
+/* ==========================================
+   PAGE TITLE
+========================================== */
 
-/* Bottom action */
-
-.reader-action {
-
-    margin-top: 30px;
-
+.page-title{
+    color:#FFD700;
+    font-size:2rem;
+    font-weight:800;
+    text-align:center;
+    margin-bottom:12px;
 }
 
-
-.reader-action a {
-
-    display: inline-block;
-
-    background: #c0392b;
-    color: white;
-
-    padding: 12px 30px;
-
-    border-radius: 25px;
-
-    text-decoration: none;
-
+.subtitle{
+    max-width:520px;
+    margin:0 auto 30px;
+    color:#cfcfcf;
+    font-size:1rem;
+    line-height:1.7;
+    text-align:center;
 }
 
+/* ==========================================
+   GOSPEL GRID
+========================================== */
 
-/* Mobile view */
+.gospel-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+
+/* ==========================================
+   GOSPEL CARD
+========================================== */
+
+.book-card{
+    display:block;
+
+    text-decoration:none;
+
+    background:#1b1b1b;
+
+    border:1px solid #333;
+
+    border-radius:22px;
+
+    padding:24px 18px;
+
+    transition:.25s ease;
+
+    text-align:center;
+}
+
+.book-card:hover,
+.book-card:active{
+
+    background:#202020;
+
+    border-color:#FFD700;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.35);
+}
+
+.book-card h2{
+
+    color:#FFD700;
+
+    font-size:1.6rem;
+
+    margin-bottom:10px;
+
+    font-weight:800;
+}
+
+.book-card p{
+
+    color:#ffffff;
+
+    font-size:1rem;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+}
+
+.book-card small{
+
+    color:#bbbbbb;
+
+    font-size:.9rem;
+
+    display:block;
+
+    line-height:1.5;
+}
+
+/* ==========================================
+   ACTION BAR
+========================================== */
+
+.action-bar{
+
+    position:fixed;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    max-width:700px;
+
+    margin:auto;
+
+    display:flex;
+
+    gap:12px;
+
+    padding:14px 16px;
+
+    background:#111111;
+
+    border-top:1px solid #333;
+}
+
+.action-bar a{
+
+    flex:1;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    background:#1b1b1b;
+
+    color:#FFD700;
+
+    border:1px solid #333;
+
+    border-radius:18px;
+
+    padding:14px 0;
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    transition:.25s ease;
+}
+
+.action-bar a:hover,
+.action-bar a:active{
+
+    background:#242424;
+
+    border-color:#FFD700;
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
 
 @media(max-width:600px){
 
-    .gospel-grid {
-
-        grid-template-columns: 1fr;
-
+    .container{
+        padding:18px 14px 100px;
     }
 
-
-    .reader-card {
-
-        padding: 15px;
-
+    .header-logo{
+        width:54px;
+        height:54px;
     }
 
+    .header-text h2{
+        font-size:1.8rem;
+    }
 
-    .reader-card h2 {
+    .header-text p{
+        font-size:.95rem;
+    }
 
-        font-size: 24px;
+    .page-title{
+        font-size:1.7rem;
+    }
 
+    .subtitle{
+        font-size:.95rem;
+        margin-bottom:24px;
+    }
+
+    .gospel-grid{
+        grid-template-columns:1fr;
+    }
+
+    .book-card{
+        padding:22px 18px;
+    }
+
+    .book-card h2{
+        font-size:1.45rem;
+    }
+
+    .action-bar{
+        padding:12px 14px;
+    }
+
+    .action-bar a{
+        font-size:.95rem;
+        border-radius:16px;
     }
 
 }

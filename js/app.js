@@ -1,165 +1,438 @@
+/*====================================
+JESUSPEAK APP.JS
+Version 3.0 Foundation
+====================================*/
+
+
 let lastIndex = -1;
 
 let matches = [];
 
 let currentQuote = null;
 
+
+/*====================================
+DISPLAY QUOTE
+====================================*/
+
+function displayQuote(quote) {
+
+  currentQuote = quote;
+
+
+  const quoteBox =
+    document.getElementById("quote");
+
+  if (quoteBox) {
+
+    quoteBox.textContent =
+      quote.text;
+
+  }
+
+
+  const reference =
+    document.getElementById("reference");
+
+
+  if (reference && quote.reference) {
+
+    reference.textContent =
+      `${quote.reference.book} ${quote.reference.chapter}:${quote.reference.verses.join(", ")}`;
+
+  }
+
+
+  const meaning =
+    document.getElementById("meaning");
+
+  if (meaning) {
+
+    meaning.textContent =
+      quote.meaning;
+
+  }
+
+
+  const prayer =
+    document.getElementById("prayer");
+
+  if (prayer) {
+
+    prayer.textContent =
+      quote.prayer;
+
+  }
+
+}
+
+
+/*====================================
+NEXT QUOTE
+====================================*/
+
 function nextQuote() {
+
   let random;
 
+
   do {
-    random = Math.floor(Math.random() * jesusQuotes.length);
+
+    random =
+      Math.floor(Math.random() * jesusQuotes.length);
+
   } while (random === lastIndex);
+
 
   lastIndex = random;
 
-  const quote = jesusQuotes[random];
 
-  currentQuote = quote;
-
-  document.getElementById("quote").textContent = quote.text;
-  document.getElementById("meaning").textContent = quote.meaning;
-  document.getElementById("prayer").textContent = quote.prayer;
-}
-
-function saveFavorite() {
-  const current = {
-    text: document.getElementById("quote").textContent,
-    meaning: document.getElementById("meaning").textContent,
-    prayer: document.getElementById("prayer").textContent
-  };
-
-  let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
-
-  favorites.push(current);
-
-  localStorage.setItem("favorites", JSON.stringify(favorites));
-
-  alert("Quote saved to favorites!");
-}
-
-function viewFavorites() {
-  let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
-
-  if (favorites.length === 0) {
-    alert("No favorites saved yet.");
-    return;
-  }
-
-  console.log(favorites);
-
-  alert("You have " + favorites.length + " saved favorite(s).");
-}
-
-function showPopup() {
-  document.getElementById("popupOverlay").style.display = "flex";
-}
-
-function closePopup() {
-  document.getElementById("popupOverlay").style.display = "none";
-}
-
-function proceedToClassroom() {
-  window.location.href =
-    "https://classroom.google.com/c/NzcwNjM5MzYzMzk4?cjc=64zjycpr";
-}
-function searchQuote() {
-  const search = document.getElementById("searchInput").value.toLowerCase().trim();
-
-  if (search === "") {
-    alert("Please enter a keyword or Bible reference.");
-    return;
-  }
-
-   matches = jesusQuotes.filter(quote =>
-    quote.text.toLowerCase().includes(search) ||
-    quote.meaning.toLowerCase().includes(search) ||
-    quote.prayer.toLowerCase().includes(search)
+  displayQuote(
+    jesusQuotes[random]
   );
 
-  const resultsBox = document.getElementById("searchResults");
-
-  if (matches.length === 0) {
-    resultsBox.innerHTML = "<p>No matching sayings found.</p>";
-    return;
-  }
-
-  let html = "";    
-
-  matches.forEach((quote, index) => {
-    html += `
-    <div class="search-item" onclick="showQuote(${index})">
-    
-        <strong>${index + 1}.</strong> ${quote.text}
-      </div>
-      <hr>
-    `;
-  });
-
-  resultsBox.innerHTML = html;
-  resultsBox.style.display = "block";
-  document.getElementById("searchHeader").innerHTML =
-`🔍 Search Results (${matches.length}) ▲`;
 }
 
-function toggleResults() {
-  const results = document.getElementById("searchResults");
-  const header = document.getElementById("searchHeader");
 
-  if (results.style.display === "none") {
-    results.style.display = "block";
-    header.innerHTML = "🔍 Search Results ▲";
-  } else {
-    results.style.display = "none";
-    header.innerHTML = "🔍 Search Results ▼";
-  }
-}
-function showQuote(index) {
-  const quote = matches[index];
+/*====================================
+DAILY SCRIPTURE
+====================================*/
 
-  currentQuote = quote;
-  
-document.querySelectorAll(".search-item").forEach(item => {
-  item.classList.remove("selected");
-});
+function loadDailyScripture() {
 
-document.querySelectorAll(".search-item")[index].classList.add("selected");
-  document.getElementById("quote").textContent = quote.text;
-  document.getElementById("meaning").textContent = quote.meaning;
-  document.getElementById("prayer").textContent = quote.prayer;
-}
 
-function openReflection() {
-  if (currentQuote) {
-    localStorage.setItem(
-      "selectedQuote",
-      JSON.stringify(currentQuote)
+  const today =
+    new Date().toDateString();
+
+
+  const savedDate =
+    localStorage.getItem("dailyDate");
+
+
+  const savedQuote =
+    localStorage.getItem("dailyQuote");
+
+
+  if (savedDate === today && savedQuote) {
+
+
+    displayQuote(
+      JSON.parse(savedQuote)
     );
 
-    window.location.href = "reflection.html";
+
+    return;
+
   }
+
+
+  let random;
+
+
+  do {
+
+    random =
+      Math.floor(Math.random() * jesusQuotes.length);
+
+  } while (random === lastIndex);
+
+
+  lastIndex = random;
+
+
+  const quote =
+    jesusQuotes[random];
+
+
+  localStorage.setItem(
+    "dailyDate",
+    today
+  );
+
+
+  localStorage.setItem(
+    "dailyQuote",
+    JSON.stringify(quote)
+  );
+
+
+  displayQuote(quote);
+
 }
 
-// Show a quote when the app starts
-nextQuote();
-function continueReading() {
 
-    const lastBook = localStorage.getItem("lastBook");
-    const lastChapter = localStorage.getItem("lastChapter");
+/*====================================
+SEARCH JESUS WORDS
+====================================*/
 
-    if (!lastBook || !lastChapter) {
+function searchQuote() {
 
-        alert("You have not started reading a Gospel yet.");
-        return;
 
-    }
+  const input =
+    document.getElementById("searchInput");
 
-    window.location.href =
-        "chapter.html?book=" +
-        lastBook +
-        "&chapter=" +
-        lastChapter;
+
+  if (!input) return;
+
+
+  const keyword =
+    input.value.toLowerCase().trim();
+
+
+  matches = [];
+
+
+  if (keyword === "") {
+
+    toggleResults(false);
+
+    return;
+
+  }
+
+
+  matches =
+    jesusQuotes.filter(item => {
+
+
+      return (
+
+        item.text.toLowerCase().includes(keyword) ||
+
+        item.meaning.toLowerCase().includes(keyword) ||
+
+        item.prayer.toLowerCase().includes(keyword)
+
+      );
+
+
+    });
+
+
+  showResults();
 
 }
 
+
+/*====================================
+SHOW SEARCH RESULTS
+====================================*/
+
+function showResults() {
+
+
+  const box =
+    document.getElementById("searchResults");
+
+
+  if (!box) return;
+
+
+  box.innerHTML = "";
+
+
+  matches.forEach(item => {
+
+
+    const result =
+      document.createElement("div");
+
+
+    result.className =
+      "search-item";
+
+
+    result.textContent =
+      item.text;
+
+
+    result.onclick =
+      function() {
+
+        displayQuote(item);
+
+        toggleResults(false);
+
+      };
+
+
+    box.appendChild(result);
+
+
+  });
+
+
+  toggleResults(true);
+
+}
+
+
+/*====================================
+TOGGLE RESULTS
+====================================*/
+
+function toggleResults(show) {
+
+
+  const box =
+    document.getElementById("searchResults");
+
+
+  if (!box) return;
+
+
+  box.style.display =
+    show ? "block" : "none";
+
+}
+
+
+/*====================================
+SAVE FAVORITE
+====================================*/
+
+function saveFavorite() {
+
+
+  if (!currentQuote) {
+
+    alert("No scripture selected.");
+
+    return;
+
+  }
+
+
+  let favorites =
+    JSON.parse(
+      localStorage.getItem("favorites")
+    ) || [];
+
+
+  const exists =
+    favorites.some(item =>
+      item.text === currentQuote.text
+    );
+
+
+  if (exists) {
+
+    alert("Already saved in favorites.");
+
+    return;
+
+  }
+
+
+  favorites.push(currentQuote);
+
+
+  localStorage.setItem(
+    "favorites",
+    JSON.stringify(favorites)
+  );
+
+
+  alert("Saved to favorites.");
+
+}
+
+
+/*====================================
+VIEW FAVORITES
+====================================*/
+
+function viewFavorites() {
+
+
+  const favorites =
+    JSON.parse(
+      localStorage.getItem("favorites")
+    ) || [];
+
+
+  if (favorites.length === 0) {
+
+    alert("No favorites saved yet.");
+
+    return;
+
+  }
+
+
+  displayQuote(
+    favorites[0]
+  );
+
+}
+
+
+/*====================================
+REFLECTION PAGE
+====================================*/
+
+function openReflection() {
+
+
+  window.location.href =
+    "reflection.html";
+
+}
+
+
+/*====================================
+POPUP CONTROL
+====================================*/
+
+function showPopup(id) {
+
+
+  const popup =
+    document.getElementById(id);
+
+
+  if (popup) {
+
+    popup.style.display =
+      "block";
+
+  }
+
+}
+
+
+function closePopup(id) {
+
+
+  const popup =
+    document.getElementById(id);
+
+
+  if (popup) {
+
+    popup.style.display =
+      "none";
+
+  }
+
+}
+
+
+/*====================================
+CYBERMISSION CLASSROOM
+====================================*/
+
+function proceedToClassroom() {
+
+
+  window.location.href =
+    "https://classroom.google.com";
+
+}
+
+/*====================================
+START APP
+====================================*/
+
+loadDailyScripture();
 

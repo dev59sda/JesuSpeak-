@@ -1,62 +1,131 @@
 /* =========================================
-   Be Like Jesus - JesuSpeak
+   JESUSPEAK
+   BE LIKE JESUS
+   Seamless • Bold • Gold
 ========================================= */
 
-.container {
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 20px;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-.container h1 {
-    text-align: center;
-    font-size: 2.3rem;
-    color: #D4AF37;
-    margin-bottom: 10px;
+body{
+    background:#0f0f0f;
+    color:#ffffff;
+    font-family:"Inter","Segoe UI",sans-serif;
 }
 
-.subtitle {
-    max-width: 320px;
-    margin: 0 auto 25px;
-    text-align: center;
-    color: #cccccc;
-    font-size: 1rem;
-    line-height: 1.5;
+.container{
+    max-width:700px;
+    margin:0 auto;
+    padding:22px 18px 100px;
 }
 
-.gospel-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+.container h1{
+    text-align:center;
+    color:#FFD700;
+    font-size:2.2rem;
+    font-weight:800;
+    margin-bottom:8px;
 }
 
-.book-card {
-    display: block;
-    text-decoration: none;
-    background: #1b1b1b;
-    border: 2px solid #D4AF37;
-    border-radius: 16px;
-    padding: 18px 15px;
-    text-align: center;
-    transition: all 0.3s ease;
+.subtitle{
+    text-align:center;
+    color:#bdbdbd;
+    font-size:.95rem;
+    line-height:1.6;
+    margin-bottom:28px;
+    letter-spacing:.5px;
+}
+
+.gospel-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:18px;
+}
+
+.book-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    text-decoration:none;
+
+    background:#1b1b1b;
+    border:1px solid #333;
+    border-radius:20px;
+
+    padding:22px;
+
+    transition:.25s;
 }
 
 .book-card:hover,
-.book-card:active {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 18px rgba(212,175,55,0.25);
+.book-card:active{
+
+    border-color:#FFD700;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.35);
 }
 
-.book-card h2 {
-    color: #ffffff;
-    font-size: 1.4rem;
-    margin-bottom: 10px;
+.book-card h2{
+
+    color:#FFD700;
+
+    font-size:1.5rem;
+
+    font-weight:800;
+
+    margin-bottom:6px;
 }
 
-.book-card p {
-    color: #D4AF37;
-    font-size: 0.95rem;
-    margin: 0;
-    white-space: nowrap;
+.book-card p{
+
+    color:#d0d0d0;
+
+    font-size:.95rem;
+
+    line-height:1.5;
 }
 
+.book-card::after{
+
+    content:"›";
+
+    color:#FFD700;
+
+    font-size:2rem;
+
+    font-weight:700;
+}
+
+@media(max-width:600px){
+
+.container{
+
+    padding:18px 15px 95px;
+
+}
+
+.container h1{
+
+    font-size:2rem;
+
+}
+
+.book-card{
+
+    padding:20px;
+
+}
+
+.book-card h2{
+
+    font-size:1.35rem;
+
+}
+
+}
