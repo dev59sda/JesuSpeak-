@@ -4,83 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daily Reflection - JesuSpeak</title>
-
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/reflection.css">
     <link rel="stylesheet" href="css/responsive.css">
-    
 </head>
-
 <body>
 
 <div class="card">
-
-    <!-- Back Button -->
-    <button class="back-btn" onclick="history.back()">
-        ← Back
-    </button>
-
-    <!-- Page Title -->
+    <button class="back-btn" onclick="history.back()">← Back</button>
     <h2 class="section-title">Daily Reflection</h2>
 
-    <!-- Scripture -->
-    <div class="quote" id="reflectionQuote"></div>
-
-    <!-- Bible Reference -->
+    <div class="quote" id="reflectionQuote">Loading...</div>
     <div class="quote-reference" id="reflectionReference"></div>
 
-    <!-- Meaning -->
     <h3 class="section-title">Meaning</h3>
     <div class="meaning" id="reflectionMeaning"></div>
 
-    <!-- Prayer -->
     <h3 class="section-title">Prayer</h3>
     <div class="prayer" id="reflectionPrayer"></div>
 
-    <!-- Read Chapter / Today's Digest -->
-    <button id="readChapterBtn" onclick="openDigest()">
-        💡 Today's Digest 
-    </button>
-
+    <button onclick="openDigest()">💡 Today's Digest</button>
 </div>
 
-<!-- 1. LOAD YOUR DIGESTS DATA -->
 <script src="assets/data/digests.js"></script>
-
 <script>
-// LOAD DAILY QUOTE
-const quote = JSON.parse(localStorage.getItem("dailyQuote"));
-
-if (quote) {
-    document.getElementById("reflectionQuote").textContent = quote.text;
-
-    if (quote.reference) {
-        document.getElementById("reflectionReference").textContent =
-            `${quote.reference.book} ${quote.reference.chapter}:${quote.reference.verses.join(", ")}`;
+document.addEventListener("DOMContentLoaded", () => {
+    const savedQuote = localStorage.getItem("dailyQuote");
+    if (!savedQuote) {
+        document.getElementById("reflectionQuote").textContent = "No verse for today.";
+        return;
     }
+    const quote = JSON.parse(savedQuote);
+    document.getElementById("reflectionQuote").textContent = quote.text;
+    document.getElementById("reflectionReference").textContent =
+        `${quote.reference.book} ${quote.reference.chapter}:${quote.reference.verses.join(", ")}`;
+    document.getElementById("reflectionMeaning").textContent = quote.meaning || "Meaning coming soon.";
+    document.getElementById("reflectionPrayer").textContent = quote.prayer || "Prayer coming soon.";
+});
 
-    document.getElementById("reflectionMeaning").textContent = quote.meaning;
-    document.getElementById("reflectionPrayer").textContent = quote.prayer;
-}
-
-// 2. FUNCTION TO OPEN DIGEST
 function openDigest() {
-  if(!quote) {
-    alert("No quote found");
-    return;
-  }
-
-  // Find matching digest by ID from digests.js
-  const matchingDigest = jesusDigests.find(d => d.id === quote.id);
-
-  if(matchingDigest) {
-    localStorage.setItem("currentDigest", JSON.stringify(matchingDigest));
-    window.location.href = "digest.html";
-  } else {
-    alert("Digest for this verse is coming soon 🙏");
-  }
+    const quote = JSON.parse(localStorage.getItem("dailyQuote"));
+    const matchingDigest = jesusDigests.find(d => d.id === quote.id);
+    if(matchingDigest) {
+        localStorage.setItem("currentDigest", JSON.stringify(matchingDigest));
+        window.location.href = "digest.html";
+    } else {
+        alert("Digest for this verse is coming soon 🙏");
+    }
 }
 </script>
-
 </body>
 </html>

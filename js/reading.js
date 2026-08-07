@@ -1,46 +1,138 @@
 /* ==========================================
-   JESUSPEAK READING ENGINE v1.0
+   JESUSPEAK READING HUB ENGINE v1.0
 ========================================== */
 
-const FONT_KEY = "jesuspeakReaderFont";
 
-const root = document.documentElement;
+const readingSections = {
 
-// Load saved font size
-let currentSize = parseInt(localStorage.getItem(FONT_KEY)) || 22;
+    gospel: "reader.html",
 
-applyFontSize(currentSize);
+    digest: "digest.html",
 
-function applyFontSize(size){
+    books: "books.html",
 
-    if(size < 16) size = 16;
+    devotionals: "devotionals.html",
 
-    if(size > 34) size = 34;
+    boldmission: "articles.html",
 
-    currentSize = size;
+    future: "future.html"
 
-    root.style.setProperty(
-        "--reader-font-size",
-        currentSize + "px"
-    );
+};
 
-    localStorage.setItem(FONT_KEY, currentSize);
+
+
+/* ==========================================
+   OPEN READING CONTENT
+========================================== */
+
+function openReading(section){
+
+
+    const page =
+        readingSections[section];
+
+
+    if(page){
+
+        window.location.href = page;
+
+    } else {
+
+        console.error(
+            "Reading section not available:",
+            section
+        );
+
+    }
 
 }
 
-function increaseFont(){
-    applyFontSize(currentSize + 2);
+
+
+/* ==========================================
+   GOSPEL READER
+========================================== */
+
+function openGospel(book, chapter = 1){
+
+
+    window.location.href =
+    `reader.html?book=${book}&chapter=${chapter}`;
+
 
 }
 
-function decreaseFont(){
 
-    applyFontSize(currentSize - 2);
+
+/* ==========================================
+   TODAY'S DIGEST
+========================================== */
+
+function openDigest(){
+
+
+    window.location.href =
+    "digest.html";
+
 
 }
 
-function resetFont(){
 
-    applyFontSize(22);
+
+/* ==========================================
+   CHRISTIAN BOOKS
+========================================== */
+
+function openBooks(){
+
+
+    window.location.href =
+    "books.html";
+
+
+}
+
+
+
+/* ==========================================
+   DEVOTIONALS
+========================================== */
+
+function openDevotionals(){
+
+
+    window.location.href =
+    "devotionals.html";
+
+
+}
+
+
+
+/* ==========================================
+   BOLDMISSION ARTICLES
+========================================== */
+
+function openBoldMission(){
+
+
+    window.location.href =
+    "articles.html";
+
+
+}
+
+
+
+/* ==========================================
+   FUTURE ARTICLES
+========================================== */
+
+function openFutureArticles(){
+
+
+    window.location.href =
+    "future.html";
+
 
 }

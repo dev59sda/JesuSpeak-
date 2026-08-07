@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>JesuSpeak</title>
+
+<link rel="manifest" href="manifest.json">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="app-container">
+
+<!-- ====================================
+     HEADER
+===================================== -->
+
+<header class="app-header">
+
+    <div class="header-left">
+
+        <a href=main.html">
+
+            <img
+                src="assets/images/logo/logo.png"
+                alt="JesuSpeak Logo"
+                class="header-logo">
+
+        </a>
+
+        <div class="header-text">
+
+            <h1>JesuSpeak</h1>
+
+            <p>Speak His Word. Live His Purpose.</p>
+
+        </div>
+
+    </div>
+
+    <button
+        class="menu-btn"
+        onclick="toggleMenu()"
+        aria-label="Open Menu">
+
+        ☰
+
+    </button>
+
+</header>
+
+<!-- ====================================
+     TODAY'S SAYING
+===================================== -->
+
+<section class="today-card">
+
+    <h2 class="today-title">
+
+        Today's Saying
+
+    </h2>
+
+    <div
+        id="quote"
+        class="quote"
+        onclick="openReflection()">
+
+        <p class="quote-text">
+
+            Loading...
+
+        </p>
+
+        <p class="quote-reference"></p>
+
+        <p class="tap-hint">
+
+            Tap to read today's reflection →
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ====================================
+     DASHBOARD
+===================================== -->
+
+<section class="dashboard-grid">
+      <div
+        class="feature-card"
+        onclick="window.location.href='belikeJesus.html'">
+
+        <div class="feature-content">
+
+            <h3>✝️ Words of Jesus</h3>
+
+            <p>Read every saying of Jesus.</p>
+
+        </div>
+
+        <span class="arrow">›</span>
+
+    </div>
+
+    <div
+        class="feature-card"
+        onclick="continueReading()">
+
+        <div class="feature-content">
+
+            <h3>📖 Continue Reading</h3>
+
+            <p>Resume where you stopped reading.</p>
+
+        </div>
+
+        <span class="arrow">›</span>
+
+    </div>
+
+    <div
+        class="feature-card"
+        onclick="window.location.href='books.html'">
+
+        <div class="feature-content">
+
+            <h3>📚 Christian Books</h3>
+
+            <p>Grow through Christian literature.</p>
+
+        </div>
+
+        <span class="arrow">›</span>
+
+    </div>
+
+    <div
+        class="feature-card"
+        onclick="window.location.href='boldmission.html'">
+
+        <div class="feature-content">
+
+            <h3>🌍 BoldMission Global</h3>
+
+            <p>Official Ministry Website.</p>
+
+        </div>
+
+        <span class="arrow">›</span>
+
+    </div>
+
+    <div
+        class="feature-card"
+        onclick="showPopup()">
+
+        <div class="feature-content">
+
+            <h3>🎓 CyberMission Classroom</h3>
+
+            <p>Continue your learning journey.</p>
+
+        </div>
+
+        <span class="arrow">›</span>
+
+    </div>
+
+</section>
+
+<!-- ====================================
+     BOTTOM NAVIGATION
+===================================== -->
+
+<nav
+    id="bottom-nav"
+    class="bottom-nav">
+
+    <button
+        onclick="window.location.href='main.html'">
+
+        🏠
+
+        <span>Home</span>
+
+    </button>
+
+    <button
+        onclick="continueReading()">
+
+        📖
+
+        <span>Read</span>
+
+    </button>
+
+    <button
+        onclick="toggleMenu()">
+
+        ☰
+
+        <span>Menu</span>
+
+    </button>
+
+</nav>
+
+<!-- ====================================
+     CYBERMISSION POPUP
+===================================== -->
+
+<div
+    id="popupOverlay"
+    class="popup-overlay">
+
+    <div class="popup-box">
+
+        <span
+            class="popup-close"
+            onclick="closePopup()">
+
+            ×
+
+        </span>
+
+        <h2>
+
+            CyberMission Classroom
+
+        </h2>
+
+        <button
+            onclick="proceedToClassroom()">
+
+            Teacher
+
+        </button>
+
+        <button
+            onclick="joinAsStudent()">
+
+            Student
+
+        </button>
+
+        <p>
+
+            Code: 64zjycpr
+
+        </p>
+
+    </div>
+
+</div>
+
+</div>
+
+<!-- ====================================
+     JAVASCRIPT
+===================================== -->
+
+<script src="assets/data/quotes.js"></script>
+
+<script src="js/app.js"></script>
+<script src="js/favorites.js"></script>
+<script src="js/search.js"></script>
+<script src="js/home.js"></script>
+
+</body>
+
+</html>

@@ -265,6 +265,411 @@ const jesusDigests = [
     "Rely on God's power instead of your own strength.",
     "Walk confidently in obedience, believing that with God all things are possible."
   ]
-}
+},
+  {
+  id: "matthew-28-20",
 
+  book: "matthew",
+  chapter: 28,
+  verse: 20,
+
+  reference: "Matthew 28:20",
+
+  quote: "Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you always, even unto the end of the world. Amen.",
+
+  exposition: [
+    "I have not called you to follow Me alone. My presence goes with you every moment of every day. Whether you walk through joy or hardship, I remain by your side, faithful to My promise.",
+
+    "As you obey My teachings and help others grow in faith, remember that My authority and My presence are your strength. I do not send you into the world without My guidance and power.",
+
+    "Do not fear the future or become discouraged by the challenges before you. I know every step of your journey, and I will never abandon those who trust in Me. My presence is your confidence and your peace.",
+
+    "Abide in My Word and remain faithful to My commands. As you walk in obedience, you will experience the comfort, wisdom, and assurance that come from living in close fellowship with Me.",
+
+    "Take courage today, for My promise is eternal. Until the end of the age, I am with you. Let this truth strengthen your heart, inspire your service, and fill you with unshakable hope."
+  ],
+
+  liveItToday: [
+    "Walk confidently, knowing that I am with you wherever you go.",
+    "Remain faithful to My teachings and encourage others to follow Me.",
+    "Face every challenge today with the assurance of My constant presence."
+  ]
+},
+  {
+  id: "john-14-27",
+
+  book: "john",
+  chapter: 14,
+  verse: 27,
+
+  reference: "John 14:27",
+
+  quote: "Peace I leave with you, My peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+
+  exposition: [
+    "The peace I give is unlike anything the world can offer. It does not depend on favorable circumstances or the absence of trouble. My peace flows from My unchanging presence and My perfect authority over all things.",
+
+    "When fear and uncertainty surround you, remember that I am with you. You do not need to be controlled by anxiety, for I am your Shepherd, your Protector, and your unfailing source of hope.",
+
+    "Receive My peace by trusting in My promises rather than your emotions. As you fix your heart on Me, I will strengthen you with a calm confidence that no trial can destroy.",
+
+    "Do not allow the pressures of life to steal the peace I have placed within you. Bring every burden to Me in prayer, and rest in the assurance that I am working all things according to My perfect will.",
+
+    "Let My peace rule your heart today. Walk forward without fear, knowing that I hold your future securely in My hands and that My presence will never leave you."
+  ],
+
+  liveItToday: [
+    "Choose to trust My promises instead of your fears.",
+    "Bring every worry to Me in prayer and rest in My peace.",
+    "Share My peace with others through your words, your actions, and your confidence in Me."
+  ]
+},
+  {
+  id: "john-14-6",
+
+  book: "john",
+  chapter: 14,
+  verse: 6,
+
+  reference: "John 14:6",
+
+  quote: "I am the way, the truth, and the life: no man cometh unto the Father, but by Me.",
+
+  exposition: [
+    "I am the only way that leads to the Father. You do not need to search for another path, for I have made the way through My life, My death, and My resurrection. Follow Me with confidence, and you will never walk in darkness.",
+
+    "I am the truth that never changes. In a world filled with uncertainty and deception, My Word remains the eternal standard. Build your life upon My teachings, and you will stand firm when everything else is shaken.",
+
+    "I am the source of eternal life. The life I give is more than physical existence; it is a restored relationship with the Father, filled with My grace, My peace, and My presence both now and forever.",
+
+    "Do not place your trust in human wisdom, religious traditions, or personal achievements to reach God. Salvation is found in Me alone, for I am the Savior whom the Father has sent for the redemption of the world.",
+
+    "Walk with Me each day. As you remain in Me, you will know the Father more deeply, live in the freedom of My truth, and experience the fullness of the life I have prepared for you."
+  ],
+
+  liveItToday: [
+    "Follow Me as the only way to the Father.",
+    "Build your life upon My truth and obey My Word.",
+    "Live each day in the confidence and joy of the eternal life I have given you."
+  ]
+},
+  {
+  id: "mark-5-36",
+
+  book: "mark",
+  chapter: 5,
+  verse: 36,
+
+  reference: "Mark 5:36",
+
+  quote: "Be not afraid, only believe.",
+
+  exposition: [
+    "Fear often speaks louder than faith when circumstances appear hopeless. Yet I call you to fix your eyes on Me rather than on what you see. My power is greater than every obstacle, and My presence is enough to calm your troubled heart.",
+
+    "Faith does not deny the reality of your situation; it trusts that I am greater than it. Even when others say there is no hope, continue to believe that nothing is impossible for Me.",
+
+    "Do not allow fear to control your decisions or steal your peace. Bring every anxious thought to Me, and let My promises strengthen your heart. I am always working for those who place their confidence in Me.",
+
+    "When your faith is tested, remember that I remain faithful. I see what you cannot see, and I know the end from the beginning. Trust My wisdom, My timing, and My unfailing love.",
+
+    "Choose faith today. Believe that I am able to bring life where there seems to be death, hope where there is despair, and victory where defeat appears certain. Keep your heart anchored in Me."
+  ],
+
+  liveItToday: [
+    "Replace fear with trust by focusing on My promises.",
+    "Bring every impossible situation to Me in faith.",
+    "Walk confidently today, believing that I am working on your behalf."
+  ]
+},
+  {
+  id: "matthew-11-28",
+
+  book: "matthew",
+  chapter: 11,
+  verse: 28,
+
+  reference: "Matthew 11:28",
+
+  quote: "Come unto Me, all ye that labour and are heavy laden, and I will give you rest.",
+
+  exposition: [
+    "I see every burden you carry, every sorrow you hide, and every struggle that weighs upon your heart. You do not have to face them alone. Come to Me just as you are, and I will receive you with compassion and grace.",
+
+    "The rest I offer is more than physical relief. It is the deep peace that comes from trusting Me completely. When you surrender your fears, anxieties, and disappointments to Me, your soul finds lasting refreshment in My presence.",
+
+    "Do not rely solely on your own strength, for it will eventually fail. Lean upon Me, and I will sustain you. My grace is sufficient for every challenge, and My love will never leave you.",
+
+    "Lay every burden at My feet through prayer and faithful obedience. I am gentle and humble in heart, and I delight in lifting the weight that keeps you from walking in freedom and joy.",
+
+    "Come to Me every day, not only in times of trouble but also in times of peace. As you abide in My presence, you will discover the true rest that the world can never give."
+  ],
+
+  liveItToday: [
+    "Bring every burden and concern to Me in prayer.",
+    "Trust Me to carry what is too heavy for you to bear.",
+    "Rest in My presence, knowing that My peace is sufficient for today."
+  ]
+},
+  {
+  id: "matthew-9-22",
+
+  book: "matthew",
+  chapter: 9,
+  verse: 22,
+
+  reference: "Matthew 9:22",
+
+  quote: "Daughter, be of good comfort; thy faith hath made thee whole.",
+
+  exposition: [
+    "I saw the faith of the woman who reached out to Me in her weakness, and I responded with compassion and healing. I see your heart as well, and I honor those who come to Me with sincere trust.",
+
+    "Faith is not merely believing that I can help; it is confidently placing your hope in Me. When you draw near to Me, you discover My power, My mercy, and My unfailing love at work in your life.",
+
+    "Do not let fear, disappointment, or the opinions of others keep you from seeking Me. No matter how long you have struggled, My grace is sufficient, and My compassion never fails.",
+
+    "The wholeness I give reaches beyond the body. I desire to restore your heart, renew your mind, strengthen your spirit, and bring you into a deeper relationship with Me.",
+
+    "Take courage today and continue to trust Me. Your faith is never unnoticed, and I remain faithful to accomplish My perfect will in your life according to My wisdom and love."
+  ],
+
+  liveItToday: [
+    "Come to Me with confidence, trusting in My compassion and power.",
+    "Refuse to let fear or discouragement keep you from believing My promises.",
+    "Rest in My ability to bring healing, restoration, and peace according to My perfect will."
+  ]
+},
+  {
+  id: "mark-2-27",
+
+  book: "mark",
+  chapter: 2,
+  verse: 27,
+
+  reference: "Mark 2:27",
+
+  quote: "The sabbath was made for man, and not man for the sabbath.",
+
+  exposition: [
+    "I established the Sabbath as a gift for your good, not as a burden to weigh you down. My desire is that you find rest, renewal, and joy in My presence rather than becoming bound by empty religious traditions.",
+
+    "True obedience is not measured by outward rituals alone but by a heart that loves God and walks in His ways. Do not allow legalism to replace mercy, compassion, and faithfulness, for these reflect My Father's heart.",
+
+    "I know your need for physical, emotional, and spiritual rest. Make time to pause from your labor and draw near to Me. In My presence you will find strength for every new day and peace for your soul.",
+
+    "Do not let religious rules overshadow My grace. I came to fulfill the Father's will and to show you that My commandments are given for your blessing, not your bondage. Walk in the freedom that comes from knowing Me.",
+
+    "Receive My invitation to live in the rhythm of grace. As you trust and obey Me, you will discover that My ways bring life, refreshment, and lasting peace to all who follow Me."
+  ],
+
+  liveItToday: [
+    "Set aside time to rest and seek My presence today.",
+    "Choose compassion and mercy over empty religious performance.",
+    "Walk in the freedom and peace that come from following Me."
+  ]
+},
+  {
+  id: "john-10-10",
+
+  book: "john",
+  chapter: 10,
+  verse: 10,
+
+  reference: "John 10:10",
+
+  quote: "The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly.",
+
+  exposition: [
+    "I came into the world to give you life in its fullest sense—a life restored to fellowship with the Father, overflowing with My peace, joy, purpose, and hope. This abundant life begins the moment you place your trust in Me.",
+
+    "The enemy seeks to steal your joy, destroy your faith, and lead you away from My truth. Do not be deceived by his lies. Remain close to Me, and you will find protection, wisdom, and strength for every battle.",
+
+    "Abundant life is not measured by earthly possessions or temporary success. It is found in knowing Me, walking in My ways, and experiencing the richness of My presence every day.",
+
+    "Stay rooted in My Word and depend upon My Spirit. As you abide in Me, I will guide your steps, sustain you through trials, and produce lasting fruit in your life that brings glory to the Father.",
+
+    "Choose My way each day. Reject whatever steals your devotion to Me, and embrace the life I freely give. In Me you will discover a hope that never fades and a joy that no circumstance can take away."
+  ],
+
+  liveItToday: [
+    "Choose to walk closely with Me and enjoy the abundant life I give.",
+    "Guard your heart against anything that steals your faith or distracts you from My truth.",
+    "Live each day with gratitude, knowing that true life is found in Me alone."
+  ]
+},
+  {
+  id: "matthew-5-14",
+
+  book: "matthew",
+  chapter: 5,
+  verse: 14,
+
+  reference: "Matthew 5:14",
+
+  quote: "Ye are the light of the world. A city that is set on an hill cannot be hid.",
+
+  exposition: [
+    "I have called you to shine My light in a world that is darkened by sin and hopelessness. Your life should reflect My truth, My love, and My holiness so that others may see Me through you.",
+
+    "Light is meant to be seen. Do not hide your faith out of fear or compromise your witness to please others. Stand firmly in My truth, and let your words and actions point people to the Father.",
+
+    "As you walk in obedience to My teachings, My light will shine through your character. Acts of kindness, mercy, integrity, and compassion become a testimony of My transforming power in your life.",
+
+    "Remember that you do not shine by your own strength. Remain in Me, and I will fill you with My Spirit so that your life becomes a beacon of hope to those who are searching for truth.",
+
+    "Live each day with the awareness that others are watching your example. Let your light shine brightly so that many will glorify the Father and be drawn into My kingdom."
+  ],
+
+  liveItToday: [
+    "Reflect My love and truth in every conversation and action today.",
+    "Do not hide your faith; let your life point others to Me.",
+    "Remain close to Me so that My light will shine through you wherever you go."
+  ]
+},
+{
+  id: "john-3-16",
+
+  book: "john",
+  chapter: 3,
+  verse: 16,
+
+  reference: "John 3:16",
+
+  quote: "For God so loved the world, that He gave His only begotten Son, that whosoever believeth in Him should not perish, but have everlasting life.",
+
+  exposition: [
+    "My coming into the world is the greatest expression of the Father's love. He did not send Me to condemn you but to rescue you, offering salvation to everyone who believes in Me.",
+
+    "The cross reveals how deeply you are loved. I willingly gave My life so that your sins could be forgiven and you could be reconciled to the Father. My sacrifice opened the way to eternal life.",
+
+    "Everlasting life is more than a future promise; it begins the moment you place your faith in Me. Through Me, you receive forgiveness, peace with God, and the assurance of His unending presence.",
+
+    "Do not doubt the Father's love for you. No matter your past or your failures, My invitation remains open. Come to Me in faith, and you will find mercy, grace, and a new beginning.",
+
+    "Live each day in the confidence of My Father's love. Let that love transform your heart and flow through you to others, so they too may know the hope and life that are found in Me."
+  ],
+
+  liveItToday: [
+    "Receive the Father's love by trusting in Me completely.",
+    "Share the good news of My salvation with someone today.",
+    "Reflect the love you have received by showing grace and compassion to others."
+  ]
+},
+  {
+  id: "matthew-16-24",
+
+  book: "matthew",
+  chapter: 16,
+  verse: 24,
+
+  reference: "Matthew 16:24",
+
+  quote: "If any man will come after Me, let him deny himself, and take up his cross, and follow Me.",
+
+  exposition: [
+    "Following Me requires a heart that is fully surrendered to My will. Denying yourself is not about losing your identity; it is about setting aside selfish desires so that My purpose may be fulfilled in your life.",
+
+    "Taking up your cross means choosing obedience even when it is costly. There will be challenges, sacrifices, and opposition, but My grace will sustain you, and My presence will strengthen you every step of the way.",
+
+    "Do not measure your life by earthly comfort or personal gain. True discipleship is found in loving Me above all else and faithfully walking in My commands, regardless of the cost.",
+
+    "As you follow Me daily, I will shape your character, deepen your faith, and use your life to reflect My love and truth to the world. Every act of faithful obedience brings glory to the Father.",
+
+    "Walk with Me in humility and perseverance. Though the path of discipleship may be narrow, it leads to the fullness of life, eternal joy, and the reward of being with Me forever."
+  ],
+
+  liveItToday: [
+    "Surrender your own desires and choose My will today.",
+    "Remain faithful even when obedience requires sacrifice.",
+    "Follow Me wholeheartedly, trusting that My way leads to everlasting life."
+  ]
+},
+  {
+  id: "matthew-19-14",
+
+  book: "matthew",
+  chapter: 19,
+  verse: 14,
+
+  reference: "Matthew 19:14",
+
+  quote: "Suffer little children, and forbid them not, to come unto Me: for of such is the kingdom of heaven.",
+
+  exposition: [
+    "I welcomed the little children because they are precious in My sight. Never think that anyone is too small, too young, or too insignificant to receive My love. My invitation is open to all who come to Me with humble and trusting hearts.",
+
+    "The kingdom of heaven belongs to those who approach Me with childlike faith. Such faith is marked by humility, dependence, sincerity, and confidence in My goodness rather than in personal achievement.",
+
+    "Do not allow pride, status, or self-reliance to keep you from drawing near to Me. Come with the simple trust of a child, believing that I am your loving Shepherd who delights in caring for you.",
+
+    "Value and encourage the faith of children, teaching them My Word and leading them in My ways. Those who nurture young hearts for My kingdom participate in the work that is dear to My heart.",
+
+    "Come to Me every day with a humble spirit. As you trust Me completely, you will experience the joy, peace, and assurance of living as a beloved child of your heavenly Father."
+  ],
+
+  liveItToday: [
+    "Approach Me with humility and childlike faith.",
+    "Encourage children to know, love, and follow Me.",
+    "Trust completely in My love and care, just as a child trusts a loving father."
+  ]
+},
+  {
+  id: "matthew-6-33",
+
+  book: "matthew",
+  chapter: 6,
+  verse: 33,
+
+  reference: "Matthew 6:33",
+
+  quote: "But seek ye first the kingdom of God, and His righteousness; and all these things shall be added unto you.",
+
+  exposition: [
+    "I call you to make My Father's kingdom your highest priority. Let your heart be devoted to His will above every earthly ambition, for true fulfillment is found in living for His glory.",
+
+    "Do not allow the cares of this world to consume your thoughts or direct your decisions. When you seek Me first, I faithfully provide what you truly need according to My Father's perfect wisdom and timing.",
+
+    "Seeking My kingdom means pursuing righteousness, obeying My Word, and living as My disciple each day. As you remain faithful, your life will reflect My character and bear lasting fruit.",
+
+    "Trust that My Father knows every need before you ask. He is a loving Provider who cares for His children. Walk in faith rather than anxiety, confident that He will sustain you.",
+
+    "Keep your eyes fixed on eternal treasures instead of temporary possessions. As you seek My kingdom above all else, you will discover the joy, peace, and purpose that come from living under My Father's rule."
+  ],
+
+  liveItToday: [
+    "Make God's kingdom your first priority in every decision.",
+    "Trust the Father to provide for your needs instead of worrying.",
+    "Pursue righteousness by obeying My Word and living for My glory."
+  ]
+},
+  {
+  id: "matthew-6-21",
+
+  book: "Matthew",
+  chapter: 6,
+  verse: 21,
+
+  reference: "Matthew 6:21",
+
+  quote: "For where your treasure is, there will your heart be also.",
+
+  exposition: [
+    "I invite you to examine what you value most, for the direction of your heart always follows your greatest treasure. Let your greatest desire be to know Me and to live for My kingdom.",
+
+    "Do not allow temporary possessions or worldly ambitions to become the center of your life. Earthly treasures fade, but what is invested in My kingdom will remain forever.",
+
+    "When your heart is fixed on Me, your decisions, priorities, and relationships begin to reflect My love and My truth. I transform the heart that is fully devoted to Me.",
+
+    "Guard your heart carefully, for it shapes the course of your life. Choose the treasures that draw you closer to My presence rather than those that pull you away from Me.",
+
+    "Seek first the riches that cannot be taken from you—faith, righteousness, love, and obedience. As your treasure is found in Me, your heart will rest in lasting peace and eternal hope."
+  ],
+
+  liveItToday: [
+    "Examine what occupies your thoughts and priorities, and place Me first.",
+    "Invest your time, gifts, and resources in what has eternal value.",
+    "Choose to treasure My presence above every earthly possession."
+  ]
+}
 ];

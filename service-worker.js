@@ -1,17 +1,19 @@
 /*====================================
-JESUSPEAK SERVICE WORKER V2.1
+JESUSPEAK SERVICE WORKER V4.0
 ====================================*/
 
-const CACHE_NAME = "jesuspeak-cache-v2.1";
+const CACHE_NAME = "jesuspeak-cache-v4.0";
 
 const urlsToCache = [
 
     "/",
     "index.html",
-    "home.html",
+    "main.html",
     "belikeJesus.html",
     "books.html",
+    "reader.html",
     "reflection.html",
+    "digest.html",
     "chapter.html",
 
     "manifest.json",
@@ -36,51 +38,46 @@ const urlsToCache = [
     "assets/images/logo/logo.png"
 ];
 
-
-/* Install */
+/*====================================
+INSTALL
+====================================*/
 
 self.addEventListener("install", event => {
+
+    self.skipWaiting();
 
     event.waitUntil(
 
         caches.open(CACHE_NAME)
-
-        .then(cache => {
-
-            return cache.addAll(urlsToCache);
-
-        })
+            .then(cache => cache.addAll(urlsToCache))
 
     );
 
-    self.skipWaiting();
-
 });
 
-
-/* Activate */
+/*====================================
+ACTIVATE
+====================================*/
 
 self.addEventListener("activate", event => {
 
     event.waitUntil(
 
-        caches.keys().then(keys => {
+        caches.keys().then(keys =>
 
-            return Promise.all(
+            Promise.all(
 
                 keys.map(key => {
 
                     if (key !== CACHE_NAME) {
-
                         return caches.delete(key);
-
                     }
 
                 })
 
-            );
+            )
 
-        })
+        )
 
     );
 
@@ -88,20 +85,27 @@ self.addEventListener("activate", event => {
 
 });
 
-
-/* Fetch */
+/*====================================
+FETCH
+====================================*/
 
 self.addEventListener("fetch", event => {
+
+    if (event.request.method !== "GET") return;
 
     event.respondWith(
 
         caches.match(event.request)
+            .then(cached => {
 
-        .then(response => {
+                if (cached) {
+                    return cached;
+                }
 
-            return response || fetch(event.request);
+                return fetch(event.request);
 
-        })
+            })
+            .catch(() => caches.match("main.html"))
 
     );
 

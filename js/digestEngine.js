@@ -4,8 +4,7 @@
 ====================================*/
 
 let currentDigest = null;
-
-
+let focusMode = false;
 /*====================================
  LOAD TODAY'S DIGEST
 ====================================*/
@@ -22,7 +21,6 @@ function loadTodayDigest(){
 
     }
 
-
     const today = new Date().toDateString();
 
     const savedDay =
@@ -30,7 +28,6 @@ function loadTodayDigest(){
 
     const savedDigest =
         localStorage.getItem("currentDigest");
-
 
     if(savedDay === today && savedDigest){
 
@@ -44,16 +41,13 @@ function loadTodayDigest(){
             Math.floor(Date.now() / 86400000)
             % jesusDigests.length;
 
-
         currentDigest =
             jesusDigests[index];
-
 
         localStorage.setItem(
             "digestDay",
             today
         );
-
 
         localStorage.setItem(
             "currentDigest",
@@ -62,12 +56,9 @@ function loadTodayDigest(){
 
     }
 
-
     displayDigest();
 
 }
-
-
 
 /*====================================
  DISPLAY DIGEST
@@ -76,7 +67,6 @@ function loadTodayDigest(){
 function displayDigest(){
 
     if(!currentDigest) return;
-
 
     const verseLocation =
         document.getElementById("verseLocation");
@@ -90,7 +80,6 @@ function displayDigest(){
     const livePoints =
         document.getElementById("livePoints");
 
-
     if(verseLocation){
 
         verseLocation.textContent =
@@ -98,14 +87,12 @@ function displayDigest(){
 
     }
 
-
     if(verseQuote){
 
         verseQuote.textContent =
             `"${currentDigest.quote}"`;
 
     }
-
 
     if(exposition){
 
@@ -116,7 +103,6 @@ function displayDigest(){
 
     }
 
-
     if(livePoints){
 
         livePoints.innerHTML =
@@ -126,12 +112,10 @@ function displayDigest(){
 
     }
 
-
     const readButton =
         document.getElementById(
             "readChapterBtn"
         );
-
 
     if(readButton){
 
@@ -146,8 +130,6 @@ function displayDigest(){
 
 }
 
-
-
 /*====================================
  SHARE DIGEST
 ====================================*/
@@ -156,14 +138,12 @@ function shareDigest(){
 
     if(!currentDigest) return;
 
-
     const text =
 `"${currentDigest.quote}"
 
 ${currentDigest.reference}
 
 From JesuSpeak`;
-
 
     if(navigator.share){
 
@@ -188,8 +168,6 @@ From JesuSpeak`;
 
 }
 
-
-
 /*====================================
  SAVE DIGEST
 ====================================*/
@@ -198,14 +176,12 @@ function saveDigest(){
 
     if(!currentDigest) return;
 
-
-    let favorites =
+   const  favorites =
         JSON.parse(
             localStorage.getItem(
                 "digestFavorites"
             )
         ) || [];
-
 
     const exists =
         favorites.some(
@@ -213,17 +189,14 @@ function saveDigest(){
             item.id === currentDigest.id
         );
 
-
     if(!exists){
 
         favorites.push(currentDigest);
-
 
         localStorage.setItem(
             "digestFavorites",
             JSON.stringify(favorites)
         );
-
 
         alert(
             "Digest saved to Favorites."
@@ -240,8 +213,6 @@ function saveDigest(){
 
 }
 
-
-
 /*====================================
  ADD NOTE
 ====================================*/
@@ -250,12 +221,10 @@ function addNote(){
 
     if(!currentDigest) return;
 
-
     const note =
         prompt(
             "Write your reflection:"
         );
-
 
     if(note){
 
@@ -267,7 +236,6 @@ function addNote(){
 
         );
 
-
         alert(
             "Reflection saved."
         );
@@ -275,9 +243,32 @@ function addNote(){
     }
 
 }
+/*====================================
+ FOCUS MODE
+====================================*/
 
+function toggleFocusMode(){
 
+    focusMode = !focusMode;
 
+    document.body.classList.toggle(
+        "focus-mode",
+        focusMode
+    );
+
+    const focusBtn =
+        document.getElementById("focusBtn");
+
+    if(focusBtn){
+
+        focusBtn.classList.toggle(
+            "active",
+            focusMode
+        );
+
+    }
+
+}
 /*====================================
  GET CURRENT DIGEST
 ====================================*/
@@ -287,8 +278,6 @@ function getCurrentDigest(){
     return currentDigest;
 
 }
-
-
 
 /*====================================
  START ENGINE
