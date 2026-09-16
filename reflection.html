@@ -3,55 +3,237 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Daily Reflection - JesuSpeak</title>
+
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/reflection.css">
     <link rel="stylesheet" href="css/responsive.css">
 </head>
+
 <body>
 
 <div class="card">
-    <button class="back-btn" onclick="history.back()">← Back</button>
-    <h2 class="section-title">Daily Reflection</h2>
 
-    <div class="quote" id="reflectionQuote">Loading...</div>
-    <div class="quote-reference" id="reflectionReference"></div>
+    <button class="back-btn" onclick="history.back()">
+        ← Back
+    </button>
 
-    <h3 class="section-title">Meaning</h3>
-    <div class="meaning" id="reflectionMeaning"></div>
+    <h2 class="section-title">
+        Daily Reflection
+    </h2>
 
-    <h3 class="section-title">Prayer</h3>
-    <div class="prayer" id="reflectionPrayer"></div>
+    <div class="quote" id="reflectionQuote">
+        Loading...
+    </div>
 
-    <button onclick="openDigest()">💡 Today's Digest</button>
+    <div class="quote-reference" id="reflectionReference">
+    </div>
+
+
+    <h3 class="section-title">
+        Meaning
+    </h3>
+
+    <div class="meaning" id="reflectionMeaning">
+    </div>
+
+
+    <h3 class="section-title">
+        Prayer
+    </h3>
+
+    <div class="prayer" id="reflectionPrayer">
+    </div>
+
+
+    <!-- TODAY'S DIGEST -->
+
+    <button onclick="openDigest()">
+        💡 Today's Digest
+    </button>
+
 </div>
 
-<script src="assets/data/digests.js"></script>
+
+<!-- ====================================
+     DAILY SCRIPTURE DATA
+===================================== -->
+
+<script src="assets/data/quotes.js"></script>
+
+
+<!-- ====================================
+     REFLECTION
+===================================== -->
+
 <script>
+
 document.addEventListener("DOMContentLoaded", () => {
-    const savedQuote = localStorage.getItem("dailyQuote");
+
+    const savedQuote =
+        localStorage.getItem("dailyQuote");
+
+
     if (!savedQuote) {
-        document.getElementById("reflectionQuote").textContent = "No verse for today.";
+
+        document.getElementById(
+            "reflectionQuote"
+        ).textContent =
+            "No verse for today.";
+
         return;
+
     }
-    const quote = JSON.parse(savedQuote);
-    document.getElementById("reflectionQuote").textContent = quote.text;
-    document.getElementById("reflectionReference").textContent =
-        `${quote.reference.book} ${quote.reference.chapter}:${quote.reference.verses.join(", ")}`;
-    document.getElementById("reflectionMeaning").textContent = quote.meaning || "Meaning coming soon.";
-    document.getElementById("reflectionPrayer").textContent = quote.prayer || "Prayer coming soon.";
+
+
+    let quote;
+
+    try {
+
+        quote = JSON.parse(savedQuote);
+
+    } catch (error) {
+
+        console.error(
+            "Unable to read today's Scripture.",
+            error
+        );
+
+        document.getElementById(
+            "reflectionQuote"
+        ).textContent =
+            "Unable to load today's Scripture.";
+
+        return;
+
+    }
+
+
+    /*--------------------------------
+      SCRIPTURE
+    --------------------------------*/
+
+    document.getElementById(
+        "reflectionQuote"
+    ).textContent =
+        quote.text || "Scripture unavailable.";
+
+
+    /*--------------------------------
+      REFERENCE
+    --------------------------------*/
+
+    if (
+        quote.reference &&
+        quote.reference.book &&
+        quote.reference.chapter &&
+        quote.reference.verses
+    ) {
+
+        document.getElementById(
+            "reflectionReference"
+        ).textContent =
+            `${quote.reference.book} ${quote.reference.chapter}:${quote.reference.verses.join(", ")}`;
+
+    }
+
+
+    /*--------------------------------
+      MEANING
+    --------------------------------*/
+
+    document.getElementById(
+        "reflectionMeaning"
+    ).textContent =
+        quote.meaning ||
+        "Meaning coming soon.";
+
+
+    /*--------------------------------
+      PRAYER
+    --------------------------------*/
+
+    document.getElementById(
+        "reflectionPrayer"
+    ).textContent =
+        quote.prayer ||
+        "Prayer coming soon.";
+
 });
 
+
+/*====================================
+ OPEN TODAY'S DIGEST
+
+ Reflection does NOT find the digest.
+
+ DigestEngine will:
+ ScriptureEngine → dailyQuote → ID
+ DigestEngine → jesusDigests → matching ID
+====================================*/
+
 function openDigest() {
-    const quote = JSON.parse(localStorage.getItem("dailyQuote"));
-    const matchingDigest = jesusDigests.find(d => d.id === quote.id);
-    if(matchingDigest) {
-        localStorage.setItem("currentDigest", JSON.stringify(matchingDigest));
-        window.location.href = "digest.html";
-    } else {
-        alert("Digest for this verse is coming soon 🙏");
+
+    const savedQuote =
+        localStorage.getItem("dailyQuote");
+
+
+    if (!savedQuote) {
+
+        alert(
+            "Today's Scripture is not available."
+        );
+
+        return;
+
     }
+
+
+    try {
+
+        const quote =
+            JSON.parse(savedQuote);
+
+
+        if (!quote.id) {
+
+            console.error(
+                "Today's Scripture has no ID."
+            );
+
+            alert(
+                "Today's Scripture ID is missing."
+            );
+
+            return;
+
+        }
+
+
+        /*
+         * Do NOT search jesusDigests here.
+         * Do NOT create currentDigest here.
+         *
+         * digestEngine.js will handle that.
+         */
+
+        window.location.href =
+            "digest.html";
+
+
+    } catch (error) {
+
+        console.error(
+            "Unable to open Today's Digest.",
+            error
+        );
+
+    }
+
 }
+
 </script>
+
 </body>
 </html>

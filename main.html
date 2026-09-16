@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -15,7 +14,6 @@ content="width=device-width, initial-scale=1.0">
 
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/home.css">
-<link rel="stylesheet" href="css/responsive.css">
 
 </head>
 
@@ -31,7 +29,7 @@ content="width=device-width, initial-scale=1.0">
 
     <div class="header-left">
 
-        <a href=main.html">
+        <a href="main.html">
 
             <img
                 src="assets/images/logo/logo.png"
@@ -78,19 +76,30 @@ content="width=device-width, initial-scale=1.0">
         class="quote"
         onclick="openReflection()">
 
-        <p class="quote-text">
-
-            Loading...
-
-        </p>
+        <p class="quote-text"></p>
 
         <p class="quote-reference"></p>
 
-        <p class="tap-hint">
+        <p class="tap-hint">Tap</p>
+    </div>
 
-            Tap to read today's reflection →
+</section>
 
-        </p>
+<!-- ====================================
+     FAVORITES PANEL
+===================================== -->
+
+<section id="favoritesPanel" class="favorites-panel hidden">
+
+    <div class="favorites-header">
+
+        <h2>⭐ Favorites</h2>
+
+    </div>
+
+    <div id="favoritesList">
+
+        <p>No saved verses yet.</p>
 
     </div>
 
@@ -101,7 +110,8 @@ content="width=device-width, initial-scale=1.0">
 ===================================== -->
 
 <section class="dashboard-grid">
-      <div
+
+    <div
         class="feature-card"
         onclick="window.location.href='belikeJesus.html'">
 
@@ -171,7 +181,7 @@ content="width=device-width, initial-scale=1.0">
 
         <div class="feature-content">
 
-            <h3>🎓 CyberMission Classroom</h3>
+            <h3>🎓 CyberMission Class</h3>
 
             <p>Continue your learning journey.</p>
 
@@ -191,29 +201,29 @@ content="width=device-width, initial-scale=1.0">
     id="bottom-nav"
     class="bottom-nav">
 
-    <button
-        onclick="window.location.href='main.html'">
+    <button onclick="window.location.href='main.html'">
 
         🏠
-
         <span>Home</span>
 
     </button>
 
-    <button
-        onclick="continueReading()">
+    <button onclick="window.location.href='reader.html'">
 
-        📖
-
-        <span>Read</span>
+        📖 Read
 
     </button>
 
-    <button
-        onclick="toggleMenu()">
+    <button onclick="toggleFavorites()">
+
+        ⭐
+        <span>Favorites</span>
+
+    </button>
+
+    <button onclick="toggleMenu()">
 
         ☰
-
         <span>Menu</span>
 
     </button>

@@ -125,30 +125,115 @@ h3.section-title{
     margin-bottom:22px;
 }
 
-/* ================= BUTTON ================= */
+/* ==========================================
+   TODAY'S DIGEST
+   PREMIUM JESUSPEAK BUTTON
+   ========================================== */
 
-#readChapterBtn{
+button[onclick="openDigest()"]{
+
+    position:relative;
+
     width:100%;
-    height:54px;
+    min-height:58px;
 
-    border:none;
-    border-radius:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
 
-    background:linear-gradient(180deg,#FFD700,#D4AF37);
+    margin:8px 0 4px;
+    padding:15px 20px;
 
-    color:#111;
+    background:
+        linear-gradient(
+            145deg,
+            #262626 0%,
+            #1b1b1b 55%,
+            #121212 100%
+        );
+
+    color:#FFD700;
+
+    border:1px solid rgba(255,215,0,.55);
+
+    border-radius:16px;
 
     font-size:1rem;
     font-weight:800;
+    letter-spacing:.2px;
 
     cursor:pointer;
 
-    transition:.3s;
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.45),
+        0 0 12px rgba(255,215,0,.10),
+        inset 0 1px 0 rgba(255,255,255,.05);
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease,
+        color .25s ease;
 }
 
-#readChapterBtn:hover{
-    transform:translateY(-2px);
-    box-shadow:0 8px 18px rgba(255,215,0,.28);
+/* Gold accent line */
+
+button[onclick="openDigest()"]::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:18px;
+    right:18px;
+    top:0;
+
+    height:1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,215,0,.75),
+            transparent
+        );
+
+    opacity:.8;
+}
+
+/* Hover / tap */
+
+button[onclick="openDigest()"]:hover{
+
+    transform:translateY(-3px);
+
+    background:
+        linear-gradient(
+            145deg,
+            #303030 0%,
+            #202020 55%,
+            #151515 100%
+        );
+
+    border-color:#FFD700;
+
+    color:#FFD700;
+
+    box-shadow:
+        0 12px 25px rgba(0,0,0,.55),
+        0 0 18px rgba(255,215,0,.20);
+}
+
+/* Press */
+
+button[onclick="openDigest()"]:active{
+
+    transform:translateY(0);
+
+    box-shadow:
+        0 5px 12px rgba(0,0,0,.45),
+        0 0 10px rgba(255,215,0,.12);
 }
 
 /* ================= MOBILE ================= */
@@ -174,8 +259,16 @@ h3.section-title{
     font-size:.98rem;
 }
 
-#readChapterBtn{
-    height:52px;
+button[onclick="openDigest()"]{
+
+    min-height:54px;
+
+    padding:14px 16px;
+
+    border-radius:15px;
+
+    font-size:.98rem;
+
 }
 
 }

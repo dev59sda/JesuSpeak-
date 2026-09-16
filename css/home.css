@@ -10,7 +10,7 @@ JESUSPEAK HOME V3.0 PREMIUM
 
 body{
     background:#121212;
-    color:#FFD700;
+    color:#ffffff;
     font-family:Arial,sans-serif;
 }
 
@@ -92,97 +92,297 @@ BACK BUTTON
     box-shadow:0 0 12px rgba(255,215,0,.20);
 }
 
-/*==============================
-TODAY CARD
-==============================*/
+/*====================================
+TODAY'S SAYING
+PREMIUM DAILY SCRIPTURE EXPERIENCE
+=====================================*/
 
 .today-card{
+
+    position:relative;
+
     margin:18px;
-    padding:22px;
-    background:linear-gradient(180deg,#202020,#181818);
+
+    padding:24px 20px 20px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #242424 0%,
+            #1b1b1b 55%,
+            #151515 100%
+        );
+
     border:1px solid rgba(255,215,0,.45);
-    border-radius:20px;
+
+    border-radius:22px;
+
     box-shadow:
-        0 10px 25px rgba(0,0,0,.45),
-        0 0 12px rgba(255,215,0,.18);
+        0 12px 28px rgba(0,0,0,.48),
+        0 0 15px rgba(255,215,0,.12),
+        inset 0 1px 0 rgba(255,255,255,.04);
+
+    overflow:hidden;
+
     animation:goldGlow 5s ease-in-out infinite;
 }
 
+/*------------------------------------
+SUBTLE TOP GOLD ACCENT
+------------------------------------*/
+
+.today-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:12%;
+    right:12%;
+
+    height:1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,215,0,.85),
+            transparent
+        );
+
+}
+
+/*------------------------------------
+GOLD GLOW
+------------------------------------*/
+
 @keyframes goldGlow{
 
-0%,100%{
-box-shadow:
-0 10px 25px rgba(0,0,0,.45),
-0 0 10px rgba(255,215,0,.15);
+    0%,100%{
+
+        box-shadow:
+            0 12px 28px rgba(0,0,0,.48),
+            0 0 12px rgba(255,215,0,.10),
+            inset 0 1px 0 rgba(255,255,255,.04);
+
+    }
+
+    50%{
+
+        box-shadow:
+            0 12px 28px rgba(0,0,0,.48),
+            0 0 20px rgba(255,215,0,.20),
+            inset 0 1px 0 rgba(255,255,255,.05);
+
+    }
+
 }
 
-50%{
-box-shadow:
-0 10px 25px rgba(0,0,0,.45),
-0 0 18px rgba(255,215,0,.35);
-}
-
-}
+/*------------------------------------
+TITLE
+------------------------------------*/
 
 .today-title{
+
     text-align:center;
-    font-size:21px;
-    margin-bottom:20px;
+
     color:#FFD700;
+
+    font-size:21px;
+
+    font-weight:800;
+
+    letter-spacing:.5px;
+
+    margin-bottom:16px;
+
 }
+
+/*------------------------------------
+SCRIPTURE AREA
+------------------------------------*/
 
 .quote{
-    background:#262626;
+
+    position:relative;
+
+    background:
+        linear-gradient(
+            180deg,
+            #292929,
+            #202020
+        );
+
+    border:1px solid rgba(255,215,0,.18);
+
     border-radius:18px;
-    padding:26px 22px;
+
+    padding:27px 20px 18px;
+
     text-align:center;
+
     cursor:pointer;
-    transition:.35s;
+
+    transition:
+        transform .3s ease,
+        background .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+
     display:flex;
+
     flex-direction:column;
+
     align-items:center;
-    gap:14px;
+
+    gap:12px;
+
+    box-shadow:
+        0 7px 18px rgba(0,0,0,.35);
+
 }
+
+/*------------------------------------
+SCRIPTURE INTERACTION
+------------------------------------*/
 
 .quote:hover{
-    background:#303030;
-    transform:translateY(-2px);
+
+    transform:translateY(-3px);
+
+    background:
+        linear-gradient(
+            180deg,
+            #303030,
+            #242424
+        );
+
+    border-color:rgba(255,215,0,.55);
+
+    box-shadow:
+        0 12px 24px rgba(0,0,0,.45),
+        0 0 15px rgba(255,215,0,.13);
+
 }
+
+/*------------------------------------
+SCRIPTURE TEXT
+------------------------------------*/
 
 .quote-text{
-    font-size:18px;
-    line-height:1.8;
-    color:#ffffff;
-    font-weight:bold;
+
     width:100%;
+
+    color:#ffffff;
+
+    font-size:19px;
+
+    line-height:1.8;
+
+    font-weight:700;
+
+    letter-spacing:.15px;
+
+    text-align:center;
+
 }
+
+/*------------------------------------
+REFERENCE
+------------------------------------*/
 
 .quote-reference{
+
     display:block;
+
     width:100%;
+
     text-align:center;
+
     color:#FFD700;
-    font-size:20px;
-    font-style:italic;
-    font-weight:600;
-    white-space:nowrap;
+
+    font-size:16px;
+
+    font-style:normal;
+
+    font-weight:700;
+
+    letter-spacing:.3px;
+
+    white-space:normal;
+
+    line-height:1.5;
+
 }
+
+/*------------------------------------
+TAP HINT
+------------------------------------*/
 
 .tap-hint{
-    display:block;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:8px;
+
     width:100%;
-    text-align:center;
-    font-size:13px;
-    color:#bbbbbb;
+
+    margin-top:4px;
+
+    padding-top:13px;
+
+    border-top:1px solid rgba(255,215,0,.16);
+
+    color:#FFD700;
+
+    font-size:12px;
+
+    font-weight:800;
+
+    letter-spacing:1px;
+
     line-height:1.5;
+
+    text-transform:uppercase;
+
+    opacity:.9;
+
+    transition:
+        color .25s ease,
+        letter-spacing .25s ease,
+        opacity .25s ease;
+
 }
- 
 
+/*------------------------------------
+TAP HINT HOVER
+------------------------------------*/
 
+.quote:hover .tap-hint{
 
+    color:#FFD700;
 
-  
-  
+    letter-spacing:1.2px;
+
+    opacity:1;
+
+}
+
+/*------------------------------------
+TAP HINT ARROW
+------------------------------------*/
+
+.quote:hover .tap-hint{
+
+    transform:translateX(2px);
+
+}
+
 /*==============================
 FEATURES
 ==============================*/
@@ -248,7 +448,7 @@ PREMIUM BOTTOM NAVIGATION
     left:16px;
     right:16px;
     display:flex;
-    justify-content:space-around;
+    justify-content:space-between;
     align-items:center;
     padding:12px;
     background:rgba(20,20,20,.96);
@@ -262,84 +462,368 @@ PREMIUM BOTTOM NAVIGATION
 }
 
 #bottom-nav button{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:4px;
+
     background:none;
+
     border:none;
+
     color:#ffffff;
-    font-size:14px;
+
+    font-size:22px;
+
     font-weight:600;
-    padding:12px 18px;
+
+    padding:10px 6px;
+
     border-radius:14px;
+
     cursor:pointer;
+
     transition:.35s;
+
+}
+
+#bottom-nav button span{
+
+    font-size:12px;
+
+    color:inherit;
+
 }
 
 #bottom-nav button:hover{
+
     color:#FFD700;
+
     background:rgba(255,215,0,.10);
+
 }
 
 #bottom-nav button.active{
+
     background:rgba(255,215,0,.12);
+
     color:#FFD700;
+
     box-shadow:0 0 12px rgba(255,215,0,.25);
+
 }
-/*==============================
-POPUP
-==============================*/
+
+/*====================================
+CYBERMISSION CLASSROOM POPUP
+JESUSPEAK PREMIUM INTERFACE
+=====================================*/
 
 .popup-overlay{
+
     position:fixed;
+
     inset:0;
+
     display:none;
+
     justify-content:center;
+
     align-items:center;
-    background:rgba(0,0,0,.75);
+
+    padding:20px;
+
+    background:rgba(0,0,0,.82);
+
+    backdrop-filter:blur(7px);
+
+    -webkit-backdrop-filter:blur(7px);
+
     z-index:2000;
+
 }
 
-.popup{
-    width:88%;
-    max-width:420px;
-    background:#1f1f1f;
-    border:1px solid rgba(255,215,0,.45);
-    border-radius:18px;
-    padding:24px;
+/*------------------------------------
+POPUP BOX
+------------------------------------*/
+
+.popup-box{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:390px;
+
+    padding:30px 24px 26px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #252525 0%,
+            #181818 55%,
+            #111111 100%
+        );
+
+    border:1px solid rgba(255,215,0,.55);
+
+    border-radius:24px;
+
     text-align:center;
-    color:#FFD700;
-    box-shadow:0 12px 30px rgba(0,0,0,.45);
+
+    color:#ffffff;
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.70),
+        0 0 25px rgba(255,215,0,.14),
+        inset 0 1px 0 rgba(255,255,255,.05);
+
+    animation:cyberPopupIn .28s ease-out;
+
 }
 
-.popup h3{
-    margin-bottom:12px;
+@keyframes cyberPopupIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px) scale(.96);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0) scale(1);
+
+    }
+
 }
 
-.popup p{
-    color:#dddddd;
-    line-height:1.7;
-}
+/*------------------------------------
+CLASSROOM ICON
+------------------------------------*/
 
-.popup-buttons{
-    margin-top:22px;
+.popup-box::before{
+
+    content:"🎓";
+
     display:flex;
+
+    align-items:center;
+
     justify-content:center;
-    gap:12px;
+
+    width:64px;
+
+    height:64px;
+
+    margin:0 auto 16px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255,215,0,.18),
+            rgba(255,215,0,.04)
+        );
+
+    border:1px solid rgba(255,215,0,.45);
+
+    border-radius:50%;
+
+    font-size:30px;
+
+    box-shadow:
+        0 0 18px rgba(255,215,0,.12);
+
 }
 
-.popup-buttons button{
-    background:#FFD700;
-    color:#111111;
-    border:none;
-    border-radius:10px;
-    padding:11px 22px;
-    font-weight:bold;
+/*------------------------------------
+CLOSE BUTTON
+------------------------------------*/
+
+.popup-close{
+
+    position:absolute;
+
+    top:12px;
+
+    right:14px;
+
+    width:34px;
+
+    height:34px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,215,0,.20);
+
+    border-radius:50%;
+
+    color:#cccccc;
+
+    font-size:25px;
+
+    line-height:1;
+
     cursor:pointer;
-    transition:.3s;
+
+    transition:.25s;
+
 }
 
-.popup-buttons button:hover{
-    background:#e6c200;
+.popup-close:hover{
+
+    background:rgba(255,215,0,.12);
+
+    border-color:#FFD700;
+
+    color:#FFD700;
+
+    transform:rotate(90deg);
+
+}
+
+/*------------------------------------
+POPUP TITLE
+------------------------------------*/
+
+.popup-box h2{
+
+    margin:0 28px 10px;
+
+    color:#FFD700;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    line-height:1.3;
+
+    letter-spacing:.3px;
+
+}
+
+/*------------------------------------
+POPUP DESCRIPTION
+------------------------------------*/
+
+.popup-box::after{
+
+    content:"Learn, grow, and continue your journey in His Word.";
+
+    display:block;
+
+    margin:0 auto 22px;
+
+    max-width:310px;
+
+    color:#cfcfcf;
+
+    font-size:14px;
+
+    line-height:1.6;
+
+}
+
+/*------------------------------------
+ACCESS BUTTONS
+------------------------------------*/
+
+.popup-box button{
+
+    width:100%;
+
+    min-height:50px;
+
+    margin:7px 0;
+
+    padding:13px 18px;
+
+    border-radius:13px;
+
+    border:1px solid rgba(255,215,0,.35);
+
+    background:#222222;
+
+    color:#FFD700;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    letter-spacing:.2px;
+
+    cursor:pointer;
+
+    transition:
+        background .25s ease,
+        color .25s ease,
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+
+}
+
+.popup-box button:hover{
+
+    background:#FFD700;
+
+    color:#111111;
+
+    border-color:#FFD700;
+
     transform:translateY(-2px);
-    box-shadow:0 0 12px rgba(255,215,0,.30);
+
+    box-shadow:
+        0 7px 18px rgba(0,0,0,.35),
+        0 0 15px rgba(255,215,0,.20);
+
+}
+
+/*------------------------------------
+CLASSROOM CODE
+------------------------------------*/
+
+.popup-box p{
+
+    margin:20px auto 0;
+
+    padding:11px 15px;
+
+    width:max-content;
+
+    max-width:100%;
+
+    background:#111111;
+
+    border:1px solid rgba(255,215,0,.30);
+
+    border-radius:11px;
+
+    color:#bbbbbb;
+
+    font-size:13px;
+
+    line-height:1.4;
+
+    letter-spacing:.4px;
+
 }
 
 /*==============================
@@ -347,20 +831,29 @@ SCROLLBAR
 ==============================*/
 
 ::-webkit-scrollbar{
+
     width:8px;
+
 }
 
 ::-webkit-scrollbar-track{
+
     background:#161616;
+
 }
 
 ::-webkit-scrollbar-thumb{
+
     background:#FFD700;
+
     border-radius:10px;
+
 }
 
 ::-webkit-scrollbar-thumb:hover{
+
     background:#e6c200;
+
 }
 
 /*==============================
@@ -368,17 +861,511 @@ TEXT SELECTION
 ==============================*/
 
 ::selection{
+
     background:#FFD700;
+
     color:#111111;
+
 }
 
 /*====================================
-END OF JESUSPEAK HOME V3.0 PREMIUM
-=====================================*/
-/*====================================
 FAVORITES
-====================================*/
+=====================================*/
 
-.favorites-box {
-    display: none;
+.favorites-panel{
+
+    margin:0 18px 18px;
+
+    padding:18px;
+
+    background:linear-gradient(180deg,#202020,#181818);
+
+    border:1px solid rgba(255,215,0,.35);
+
+    border-radius:18px;
+
+    box-shadow:
+        0 8px 18px rgba(0,0,0,.35),
+        0 0 10px rgba(255,215,0,.12);
+
+}
+
+.favorites-header{
+
+    margin-bottom:12px;
+
+}
+
+.favorites-header h2{
+
+    text-align:center;
+
+    color:#FFD700;
+
+    font-size:20px;
+
+}
+
+#favoritesList{
+
+    color:#ffffff;
+
+    line-height:1.6;
+
+}
+
+#favoritesList button{
+
+    padding:6px 12px;
+    background:transparent;
+    border:1px solid rgba(255,215,0,.35);
+    border-radius:8px;
+    color:#FFD700;
+    font-size:12px;
+    font-weight:600;
+    cursor:pointer;
+
+}
+
+.hidden{
+
+    display:none;
+
+}
+
+/*====================================
+CHRISTIAN BOOKS
+PREMIUM LIBRARY CARDS
+=====================================*/
+
+.card .feature-card{
+
+    width:100%;
+
+    min-height:86px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    margin:0 0 14px;
+
+    padding:18px 20px;
+
+    background:linear-gradient(
+        180deg,
+        #232323,
+        #1b1b1b
+    );
+
+    border:1px solid rgba(255,215,0,.28);
+
+    border-radius:18px;
+
+    box-shadow:
+        0 6px 14px rgba(0,0,0,.30);
+
+    transition:
+        transform .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease,
+        background .25s ease;
+
+    cursor:pointer;
+
+}
+
+/*====================================
+BOOK INFORMATION
+=====================================*/
+
+.card .feature-card .feature-content{
+
+    flex:1;
+
+    min-width:0;
+
+}
+
+.card .feature-card .feature-content h3{
+
+    margin:0 0 6px;
+
+    color:#FFD700;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    line-height:1.35;
+
+    white-space:normal;
+
+}
+
+.card .feature-card .feature-content p{
+
+    margin:0;
+
+    color:#cccccc;
+
+    font-size:14px;
+
+    line-height:1.5;
+
+}
+
+/*====================================
+BOOK ARROW
+=====================================*/
+
+.card .feature-card .arrow{
+
+    flex-shrink:0;
+
+    margin-left:16px;
+
+    color:#FFD700;
+
+    font-size:30px;
+
+    font-weight:300;
+
+    line-height:1;
+
+    transition:
+        transform .25s ease,
+        color .25s ease;
+
+}
+
+/*====================================
+HOVER / TAP EFFECT
+=====================================*/
+
+.card .feature-card:hover{
+
+    transform:translateY(-3px);
+
+    background:#292929;
+
+    border-color:#FFD700;
+
+    box-shadow:
+        0 10px 20px rgba(0,0,0,.40),
+        0 0 14px rgba(255,215,0,.18);
+
+}
+
+.card .feature-card:hover .arrow{
+
+    transform:translateX(5px);
+
+    color:#FFD700;
+
+}
+
+/*====================================
+CHRISTIAN BOOKS PAGE
+BLACK PAGE + ACTION BAR
+=====================================*/
+
+.card{
+
+    width:100%;
+
+    max-width:700px;
+
+    min-height:100vh;
+
+    margin:0 auto;
+
+    padding:20px;
+
+    background:#121212;
+
+    color:#ffffff;
+
+}
+
+/*====================================
+CHRISTIAN LIBRARY TITLE
+=====================================*/
+
+.card .section-title{
+
+    margin:18px 0;
+
+    color:#FFD700;
+
+    font-size:20px;
+
+    font-weight:800;
+
+    line-height:1.4;
+
+}
+
+/*====================================
+THREE-BUTTON ACTION BAR
+=====================================*/
+
+.card .action-bar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin:24px 0 10px;
+
+    padding:12px;
+
+    background:#1b1b1b;
+
+    border:1px solid rgba(255,215,0,.35);
+
+    border-radius:18px;
+
+    box-shadow:
+        0 8px 18px rgba(0,0,0,.40),
+        0 0 10px rgba(255,215,0,.10);
+
+}
+
+.card .action-bar button{
+
+    flex:1;
+
+    padding:12px 8px;
+
+    background:#222222;
+
+    border:1px solid rgba(255,215,0,.20);
+
+    border-radius:12px;
+
+    color:#FFD700;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.card .action-bar button:hover{
+
+    background:#FFD700;
+
+    color:#111111;
+
+    border-color:#FFD700;
+
+    transform:translateY(-2px);
+
+}
+
+/*====================================
+MOBILE
+=====================================*/
+
+@media(max-width:600px){
+
+    .card .feature-card{
+
+        min-height:82px;
+
+        padding:16px 18px;
+
+        border-radius:17px;
+
+    }
+
+    .card .feature-card .feature-content h3{
+
+        font-size:17px;
+
+    }
+
+    .card .feature-card .feature-content p{
+
+        font-size:13px;
+
+    }
+
+    .card .feature-card .arrow{
+
+        font-size:28px;
+
+        margin-left:12px;
+
+    }
+
+}
+
+/*====================================
+MOBILE ACTION BAR
+=====================================*/
+
+@media(max-width:480px){
+
+    .card{
+
+        padding:16px;
+
+    }
+
+    .card .action-bar{
+
+        gap:8px;
+
+        padding:10px;
+
+    }
+
+    .card .action-bar button{
+
+        font-size:13px;
+
+        padding:11px 6px;
+
+    }
+
+}
+
+/*====================================
+TODAY'S SAYING MOBILE POLISH
+=====================================*/
+
+@media(max-width:600px){
+
+    .today-card{
+
+        margin:16px;
+
+        padding:21px 16px 17px;
+
+        border-radius:20px;
+
+    }
+
+    .today-title{
+
+        font-size:20px;
+
+        margin-bottom:14px;
+
+    }
+
+    .quote{
+
+        padding:23px 16px 16px;
+
+        border-radius:17px;
+
+        gap:10px;
+
+    }
+
+    .quote-text{
+
+        font-size:17px;
+
+        line-height:1.75;
+
+    }
+
+    .quote-reference{
+
+        font-size:15px;
+
+    }
+
+    .tap-hint{
+
+        padding-top:12px;
+
+        font-size:11px;
+
+        letter-spacing:.8px;
+
+    }
+
+}
+
+/*====================================
+CYBERMISSION POPUP MOBILE
+=====================================*/
+
+@media(max-width:480px){
+
+    .popup-overlay{
+
+        padding:16px;
+
+    }
+
+    .popup-box{
+
+        max-width:100%;
+
+        padding:27px 20px 23px;
+
+        border-radius:22px;
+
+    }
+
+    .popup-box::before{
+
+        width:58px;
+
+        height:58px;
+
+        font-size:27px;
+
+        margin-bottom:14px;
+
+    }
+
+    .popup-box h2{
+
+        font-size:20px;
+
+        margin-left:20px;
+
+        margin-right:20px;
+
+    }
+
+    .popup-box::after{
+
+        font-size:13px;
+
+        margin-bottom:19px;
+
+    }
+
+    .popup-box button{
+
+        min-height:48px;
+
+        font-size:14px;
+
+    }
+
+    .popup-box p{
+
+        font-size:12px;
+
+    }
+
 }

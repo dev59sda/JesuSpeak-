@@ -1,7 +1,4 @@
-/====================================
-JESUSPEAK SCRIPTURE ENGINE V3.5 FINAL
-1 ID FOR QUOTE + REFLECTION + DIGEST
-====================================/
+
 
 let currentScripture = null;
 

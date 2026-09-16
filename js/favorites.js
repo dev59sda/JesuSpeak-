@@ -1,109 +1,376 @@
 /*====================================
-JESUSPEAK FAVORITES MODULE
+ JESUSPEAK FAVORITES MODULE V2.0
+ -------------------------------------
+ ONE CENTRAL FAVORITES SYSTEM
+
+ Storage:
+ localStorage["favorites"]
+
+ Display:
+ #favoritesList
+
+ Identity:
+ Scripture ID
+====================================*/
+
+
+/*====================================
+ GET FAVORITES
 ====================================*/
 
 function getFavorites() {
-    return JSON.parse(localStorage.getItem("favorites")) || [];
+
+    return JSON.parse(
+        localStorage.getItem("favorites")
+    ) || [];
+
 }
+
+
+function showFavoriteToast(message) {
+
+    let toast =
+        document.getElementById(
+            "favoriteToast"
+        );
+
+    if (!toast) {
+
+        toast =
+            document.createElement("div");
+
+        toast.id =
+            "favoriteToast";
+
+        toast.style.position = "fixed";
+        toast.style.left = "50%";
+        toast.style.bottom = "80px";
+        toast.style.transform =
+            "translateX(-50%)";
+        toast.style.background =
+            "#222";
+        toast.style.color =
+            "#fff";
+        toast.style.padding =
+            "12px 20px";
+        toast.style.borderRadius =
+            "8px";
+        toast.style.fontSize =
+            "15px";
+        toast.style.zIndex =
+            "9999";
+        toast.style.boxShadow =
+            "0 4px 15px rgba(0,0,0,0.25)";
+        toast.style.transition =
+            "opacity 0.3s ease";
+
+        document.body.appendChild(toast);
+    }
+
+    toast.textContent = message;
+    toast.style.opacity = "1";
+
+    clearTimeout(
+        window.favoriteToastTimer
+    );
+
+    window.favoriteToastTimer =
+        setTimeout(
+            function () {
+                toast.style.opacity = "0";
+            },
+            2200
+        );
+}
+
+
+/*====================================
+ SAVE FAVORITE — DAILY QUOTE ONLY
+====================================*/
 
 function saveFavorite() {
 
-    if (!currentScripture) {
-        alert("No scripture selected.");
+    const savedQuote =
+        localStorage.getItem("dailyQuote");
+
+
+    if (!savedQuote) {
+
+        alert(
+            "Today's Scripture is not available."
+        );
+
         return;
     }
 
-    let favorites = getFavorites();
 
-    const exists = favorites.some(item =>
-        item.text === currentScripture.text
-    );
+    let currentScripture;
+
+
+    try {
+
+        currentScripture =
+            JSON.parse(savedQuote);
+
+    } catch (error) {
+
+        console.error(
+            "Unable to read today's Scripture.",
+            error
+        );
+
+        alert(
+            "Unable to save today's Scripture."
+        );
+
+        return;
+    }
+
+
+    if (
+        !currentScripture ||
+        !currentScripture.id
+    ) {
+
+        alert(
+            "Today's Scripture is unavailable."
+        );
+
+        return;
+    }
+
+
+    let favorites =
+        getFavorites();
+
+
+    /*--------------------------------
+      CHECK BY SCRIPTURE ID
+    --------------------------------*/
+
+    const exists =
+        favorites.some(
+            item =>
+                item.id === currentScripture.id
+        );
+
 
     if (exists) {
-        alert("This scripture is already in Favorites.");
+
+        showFavoriteToast(
+            "Already in Favorites"
+        );
+
         return;
     }
 
-    favorites.push(currentScripture);
+
+    /*--------------------------------
+      SAVE DAILY QUOTE ONLY
+    --------------------------------*/
+
+    favorites.push(
+        currentScripture
+    );
+
 
     localStorage.setItem(
         "favorites",
         JSON.stringify(favorites)
     );
 
-    alert("Scripture saved successfully.");
+
+    showFavoriteToast(
+        "✓ Saved to Favorites"
+    );
+
+
+    viewFavorites();
+
 }
+
+
+/*====================================
+ MAKE SAVE FUNCTION AVAILABLE TO HTML
+====================================*/
+
+window.saveFavorite =
+    saveFavorite;
+
+
+/*====================================
+ VIEW FAVORITES
+====================================*/
 
 function viewFavorites() {
 
-    const box = document.getElementById("favoritesBox");
+    const box =
+        document.getElementById(
+            "favoritesList"
+        );
+
 
     if (!box) return;
 
-    const favorites = getFavorites();
+
+    const favorites =
+        getFavorites();
+
 
     if (favorites.length === 0) {
 
-        box.style.display = "block";
-
         box.innerHTML = `
-        <div class="feature-card">
-            <div class="feature-content">
-                <h3>No Favorites Yet</h3>
-                <p>Your saved scriptures will appear here.</p>
-            </div>
-        </div>`;
+            <p>No saved verses yet.</p>
+        `;
 
         return;
     }
 
+
     let html = "";
 
-    favorites.forEach((item, index) => {
 
-        html += `
-        <div class="feature-card">
+    favorites.forEach(
+        (item, index) => {
 
-            <div class="feature-content">
+            const reference =
+                item.reference
+                    ? formatReference(
+                        item.reference
+                    )
+                    : "Scripture";
 
-                <h3>${item.reference || "Scripture"}</h3>
 
-                <p>${item.text}</p>
+            html += `
 
-            </div>
+                <div class="feature-card">
 
-            <button onclick="removeFavorite(${index})">
-                Remove
-            </button>
+                    <div class="feature-content">
 
-        </div>`;
+                        <h3>
+                            ${reference}
+                        </h3>
 
-    });
+                        <p>
+                            ${item.text || ""}
+                        </p>
+
+                    </div>
+
+                    <button
+                        onclick="removeFavorite(${index})">
+
+                        Remove
+
+                    </button>
+
+                </div>
+
+            `;
+
+        }
+    );
+
 
     box.innerHTML = html;
-    box.style.display = "block";
+
 }
+
+
+/*====================================
+ FORMAT REFERENCE
+====================================*/
+
+function formatReference(reference) {
+
+    if (
+        typeof reference === "string"
+    ) {
+
+        return reference;
+
+    }
+
+
+    if (
+        reference &&
+        reference.book &&
+        reference.chapter &&
+        reference.verses
+    ) {
+
+        return `${reference.book} ${reference.chapter}:${reference.verses.join(", ")}`;
+
+    }
+
+
+    return "Scripture";
+
+}
+
+
+/*====================================
+ REMOVE FAVORITE
+====================================*/
 
 function removeFavorite(index) {
 
-    let favorites = getFavorites();
+    let favorites =
+        getFavorites();
 
-    favorites.splice(index, 1);
+
+    favorites.splice(
+        index,
+        1
+    );
+
 
     localStorage.setItem(
         "favorites",
         JSON.stringify(favorites)
     );
 
+
     viewFavorites();
+
 }
+
+
+/*====================================
+ CLEAR FAVORITES
+====================================*/
 
 function clearFavorites() {
 
-    if (!confirm("Clear all favorite scriptures?"))
-        return;
+    if (
+        !confirm(
+            "Clear all favorite scriptures?"
+        )
+    ) {
 
-    localStorage.removeItem("favorites");
+        return;
+    }
+
+
+    localStorage.removeItem(
+        "favorites"
+    );
+
 
     viewFavorites();
+
 }
+
+
+/*====================================
+ LOAD FAVORITES
+====================================*/
+
+document.addEventListener(
+    "DOMContentLoaded",
+    () => {
+
+        viewFavorites();
+
+    }
+);

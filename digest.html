@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="css/digest.css">
 <link rel="stylesheet" href="css/reading.css">
 <link rel="stylesheet" href="css/responsive.css">
-  
+
 </head>
 
 <body>
@@ -38,157 +38,170 @@
 
     </header>
 
-<p class="subtitle">
-    THE TRUTH. EXPLAINED. APPLIED.
-</p>
-
-<!-- READING TOOLBAR -->
-
-<section class="reading-toolbar">
-
-    <button
-        class="reading-btn"
-        onclick="decreaseFont()">
-
-        A−
-
-    </button>
-
-    <button
-        class="reading-btn"
-        onclick="resetFont()">
-
-        A
-
-    </button>
-
-    <button
-        class="reading-btn"
-        onclick="increaseFont()">
-
-        A+
-
-    </button>
-
-    <button
-        id="focusBtn"
-        class="reading-btn"
-        onclick="toggleFocusMode()">
-
-        ⛶ Focus
-
-    </button>
-
-</section>
-
-<!-- DIGEST HEADER -->
-
-<section class="quote-header">
-
-    <h2 class="verse-ref">
-        TODAY'S DIGEST
-    </h2>
-
-    <h3 class="verse-location"
-        id="verseLocation">
-        Loading...
-    </h3>
-
-    <p class="verse-quote"
-       id="verseQuote">
+    <p class="subtitle">
+        THE TRUTH. EXPLAINED. APPLIED.
     </p>
 
-</section>
 
-<div class="section-divider"></div>
+    <!-- READING TOOLBAR -->
 
-<!-- EXPOSITION -->
+    <section class="reading-toolbar">
 
-<section class="digest-content"
-     id="exposition"
-     tabindex="0">
+        <button
+            class="reading-btn"
+            onclick="decreaseFont()">
 
-</section>
-
-<!-- LIVE IT TODAY -->
-
-<section class="live-card">
-
-    <h3 class="live-title">
-        LIVE IT TODAY
-    </h3>
-
-    <div class="live-points"
-         id="livePoints">
-
-    </div>
-
-    <!-- READ FULL CHAPTER -->
-
-    <button id="readChapterBtn"
-            class="read-chapter-btn">
-
-        📖 Read Full Chapter
-
-    </button>
-
-    <!-- ACTIONS -->
-
-    <div class="action-links">
-
-        <button onclick="saveDigest()">
-
-            ⭐ SAVE
+            A−
 
         </button>
 
-        <button onclick="addNote()">
+        <button
+            class="reading-btn"
+            onclick="resetFont()">
 
-            📝 NOTE
-
-        </button>
-
-        <button onclick="shareDigest()">
-
-            ↗ SHARE
+            A
 
         </button>
 
-    </div>
+        <button
+            class="reading-btn"
+            onclick="increaseFont()">
 
-</section>
+            A+
+
+        </button>
+
+        <button
+            id="focusBtn"
+            class="reading-btn"
+            onclick="toggleFocusMode()">
+
+            ⛶ Focus
+
+        </button>
+
+    </section>
+
+
+    <!-- DIGEST HEADER -->
+
+    <section class="quote-header">
+
+        <h2 class="verse-ref">
+            TODAY'S DIGEST
+        </h2>
+
+        <h3
+            class="verse-location"
+            id="verseLocation">
+
+            Loading...
+
+        </h3>
+
+        <p
+            class="verse-quote"
+            id="verseQuote">
+        </p>
+
+    </section>
+
+
+    <div class="section-divider"></div>
+
+
+    <!-- EXPOSITION -->
+
+    <section
+        class="digest-content"
+        id="exposition"
+        tabindex="0">
+
+    </section>
+
+
+    <!-- LIVE IT TODAY -->
+
+    <section class="live-card">
+
+        <h3 class="live-title">
+            LIVE IT TODAY
+        </h3>
+
+        <div
+            class="live-points"
+            id="livePoints">
+
+        </div>
+
+
+        <!-- READ FULL CHAPTER -->
+
+      <button
+    id="readChapterBtn"
+    class="read-chapter-btn"
+    onclick="openDigestChapter()">
+    📖 Read Full Chapter
+</button>
+          
+        <!-- ACTIONS -->
+
+        <div class="action-links">
+
+ <button onclick="saveDigestToFavorites()">⭐ SAVE </button>     
+
+            <button onclick="addNote()">
+
+                📝 NOTE
+
+            </button>
+
+            <button onclick="shareDigest()">
+
+                ↗ SHARE
+
+            </button>
+
+        </div>
+
+    </section>
 
 </div>
+
 
 <!-- BOTTOM NAVIGATION -->
 
 <nav class="bottom-nav">
 
-    <button onclick="window.location.href='main.html'">
+    <button
+        onclick="window.location.href='main.html'">
 
         🏠 Home
 
     </button>
 
-    <button onclick="window.location.href='reader.html'">
-
+    <button
+onclick="openDigestChapter()">
         📖 Word
 
     </button>
 
-    <button onclick="window.location.href='favorites.html'">
+    <button
+        onclick="window.location.href='main.html#favorites'">
 
         ❤️ Favorites
 
     </button>
 
-    <button onclick="alert('Coming Soon')">
+    <button
+        onclick="alert('Coming Soon')">
 
         🌍 Bold
 
     </button>
 
-    <button onclick="alert('Coming Soon')">
+    <button
+        onclick="alert('Coming Soon')">
 
         👥 Cyber
 
@@ -196,14 +209,34 @@
 
 </nav>
 
+
 <!-- DATA -->
 
 <script src="assets/data/digests.js"></script>
 
-<!-- ENGINE -->
+
+<!-- ENGINES -->
 
 <script src="js/digestEngine.js"></script>
+
+<script src="js/favorites.js"></script>
+
 <script src="js/reading.js"></script>
+<script>
+function saveDigestToFavorites() {
+
+    if (typeof window.saveFavorite === "function") {
+
+        window.saveFavorite();
+
+    } else {
+
+        alert("Favorites system is not available.");
+
+    }
+
+}
+</script>
 
 </body>
 </html>

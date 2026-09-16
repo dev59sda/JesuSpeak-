@@ -11,6 +11,66 @@
 <link rel="stylesheet" href="css/home.css">
 <link rel="stylesheet" href="css/responsive.css">
 
+<style>
+
+.library-search {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    margin: 5px 0 18px 0;
+    border: 1px solid #444;
+    border-radius: 8px;
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+.library-search:focus {
+    border-color: #FFD700;
+}
+
+.library-search::placeholder {
+    color: #999;
+}
+
+.books-list {
+    width: 100%;
+}
+
+.book-card {
+    cursor: pointer;
+}
+
+.book-category {
+    font-size: 12px;
+    color: #FFD700;
+    margin-top: 4px;
+}
+
+.book-description {
+    font-size: 13px;
+    color: #aaa;
+    margin-top: 5px;
+    line-height: 1.4;
+}
+
+.no-books {
+    text-align: center;
+    padding: 25px 10px;
+    color: #aaa;
+    display: none;
+}
+
+.library-error {
+    text-align: center;
+    padding: 25px 10px;
+    color: #ff7777;
+    display: none;
+}
+
+</style>
+
 </head>
 
 <body>
@@ -19,77 +79,320 @@
 
 <header class="app-header">
 
-<img src="assets/images/logo/logo.png"
-alt="JesuSpeak Logo"
-class="header-logo">
+<img
+    src="assets/images/logo/logo.png"
+    alt="JesuSpeak Logo"
+    class="header-logo"
+>
 
 <div class="header-text">
+
 <h2>Christian Books</h2>
-<p> Read books that strengthen your faith and walk with Christ.</p>
+
+<p>
+Read books that strengthen your faith and walk with Christ.
+</p>
+
 </div>
 
 </header>
 
+
 <h3 class="section-title">
-📚 Christian Library
+Christian Library
 </h3>
 
-<div class="feature-card"
-onclick="window.open('https://drive.google.com/file/d/1oIDlXRTx7eV6_peFe6M4UCVcWpTibnFA/view?usp=drivesdk','_blank')">
 
-    <div class="feature-content">
-        <h3> The Holy Spirit in You</h3>
-        <p>Derek Prince</p>
-    </div>
+<!-- SEARCH -->
 
-    <span class="arrow">›</span>
+<input
+    type="search"
+    id="bookSearch"
+    class="library-search"
+    placeholder="Search books or authors..."
+    autocomplete="off"
+>
 
-</div>
+
+<!-- BOOKS -->
+
+<div id="booksList" class="books-list"></div>
 
 
-<div class="feature-card"
-onclick="window.open('YOUR_POWER_THROUGH_PRAYER_DRIVE_LINK','_blank')">
-<div class="feature-content">
-<h3>Power Through Prayer</h3>
-<p>E. M. Bounds</p>
-</div>
-<span class="arrow">›</span>
-</div>
+<!-- NO RESULTS -->
 
-<div class="feature-card"
-onclick="window.open('YOUR_UNDERSTANDING_PURPOSE_DRIVE_LINK','_blank')">
-<div class="feature-content">
-<h3>Understanding Purpose</h3>
-<p>Myles Munroe</p>
-</div>
-<span class="arrow">›</span>
+<div id="noBooks" class="no-books">
+No books found.
 </div>
 
-<div class="feature-card"
-onclick="window.open('YOUR_BE_JESUS_DRIVE_LINK','_blank')">
-<div class="feature-content">
-<h3>Be JESUS</h3>
-<p>Samuel A. Sawyerr</p>
-</div>
-<span class="arrow">›</span>
+
+<!-- LOAD ERROR -->
+
+<div id="libraryError" class="library-error">
+Unable to load the Christian Library.
 </div>
 
-<div class="feature-card"
-onclick="window.open('YOUR_START_WHERE_HE_STOPPED_DRIVE_LINK','_blank')">
-<div class="feature-content">
-<h3>Start Where He Stopped</h3>
-<p>Samuel A. Sawyerr</p>
-</div>
-<span class="arrow">›</span>
-</div>
+
+<!-- ACTION BAR -->
 
 <div class="action-bar">
-<button onclick="history.back()">Back</button>
-<button onclick="window.location.href='main.html'">Home</button>
-<button onclick="window.scrollTo(0,0)">Top</button>
+
+<button onclick="history.back()">
+Back
+</button>
+
+<button onclick="window.location.href='main.html'">
+Home
+</button>
+
+<button onclick="window.scrollTo(0,0)">
+Top
+</button>
+
 </div>
 
 </div>
+
+
+<script>
+
+let christianBooks = [];
+
+
+/*
+==================================================
+LOAD BOOK CATALOGUE
+==================================================
+*/
+
+async function loadBooks() {
+
+    try {
+
+        const response = await fetch("assets/data/books.json");
+
+        if (!response.ok) {
+            throw new Error("Unable to load books.json");
+        }
+
+        christianBooks = await response.json();
+
+        displayBooks(christianBooks);
+
+    } catch (error) {
+
+        console.error("Christian Library Error:", error);
+
+        document.getElementById("libraryError").style.display = "block";
+
+    }
+
+}
+
+
+/*
+==================================================
+DISPLAY BOOKS
+==================================================
+*/
+
+function displayBooks(books) {
+
+    const booksList = document.getElementById("booksList");
+    const noBooks = document.getElementById("noBooks");
+
+    booksList.innerHTML = "";
+
+    if (books.length === 0) {
+
+        noBooks.style.display = "block";
+
+        return;
+    }
+
+    noBooks.style.display = "none";
+
+
+    books.forEach(function(book) {
+
+        const card = document.createElement("div");
+
+        card.className = "feature-card book-card";
+
+
+        /*
+        ------------------------------------------
+        OPEN BOOK
+        ------------------------------------------
+        */
+
+        card.onclick = function() {
+
+            if (
+                !book.link ||
+                book.link.startsWith("YOUR_")
+            ) {
+
+                alert("The reading link for this book has not been added yet.");
+
+                return;
+            }
+
+            window.open(book.link, "_blank");
+
+        };
+
+
+        /*
+        ------------------------------------------
+        BOOK CONTENT
+        ------------------------------------------
+        */
+
+        const featureContent = document.createElement("div");
+
+        featureContent.className = "feature-content";
+
+
+        const title = document.createElement("h3");
+
+        title.textContent = book.title;
+
+
+        const author = document.createElement("p");
+
+        author.textContent = book.author;
+
+
+        featureContent.appendChild(title);
+
+        featureContent.appendChild(author);
+
+
+        /*
+        ------------------------------------------
+        CATEGORY
+        ------------------------------------------
+        */
+
+        if (book.category) {
+
+            const category = document.createElement("div");
+
+            category.className = "book-category";
+
+            category.textContent = book.category;
+
+            featureContent.appendChild(category);
+
+        }
+
+
+        /*
+        ------------------------------------------
+        DESCRIPTION
+        ------------------------------------------
+        */
+
+        if (book.description) {
+
+            const description = document.createElement("div");
+
+            description.className = "book-description";
+
+            description.textContent = book.description;
+
+            featureContent.appendChild(description);
+
+        }
+
+
+        /*
+        ------------------------------------------
+        ARROW
+        ------------------------------------------
+        */
+
+        const arrow = document.createElement("span");
+
+        arrow.className = "arrow";
+
+        arrow.textContent = "›";
+
+
+        /*
+        ------------------------------------------
+        BUILD CARD
+        ------------------------------------------
+        */
+
+        card.appendChild(featureContent);
+
+        card.appendChild(arrow);
+
+        booksList.appendChild(card);
+
+    });
+
+}
+
+
+/*
+==================================================
+SEARCH BOOKS
+==================================================
+*/
+
+document
+    .getElementById("bookSearch")
+    .addEventListener("input", function() {
+
+        const searchText =
+            this.value
+                .toLowerCase()
+                .trim();
+
+
+        const filteredBooks =
+            christianBooks.filter(function(book) {
+
+                return (
+
+                    book.title
+                        .toLowerCase()
+                        .includes(searchText)
+
+                    ||
+
+                    book.author
+                        .toLowerCase()
+                        .includes(searchText)
+
+                    ||
+
+                    book.category
+                        .toLowerCase()
+                        .includes(searchText)
+
+                );
+
+            });
+
+
+        displayBooks(filteredBooks);
+
+    });
+
+
+/*
+==================================================
+START LIBRARY
+==================================================
+*/
+
+loadBooks();
+
+</script>
 
 </body>
 </html>
