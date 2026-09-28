@@ -2071,7 +2071,21 @@ const jesusQuotes = [
 
   prayer: "Lord Jesus, help me remain in Your love and reflect it to others. Amen."
 },
+{
+  id: "john-3-14-15",
 
+  text: "Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up, that everyone who believes may have eternal life in Him.",
+
+  reference: {
+    book: "John",
+    chapter: 3,
+    verses: [14, 15]
+  },
+
+  meaning: "Jesus points to the bronze serpent lifted up by Moses as a picture of His own sacrifice. Whoever looks to Him in faith receives eternal life.",
+
+  prayer: "Jesus, help me to look to You with faith and trust. Let Your sacrifice remind me of Your love and lead me into eternal life. Amen."
+}
 
   
 ];

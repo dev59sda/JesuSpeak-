@@ -1110,8 +1110,180 @@ const jesusDigests = [
     "Look to Me instead of allowing your circumstances to control your heart.",
     "Face today's challenges with courage, knowing that My presence is greater than the storm."
   ]
+},
+  {
+  id: "luke-19-10",
+
+  book: "luke",
+  chapter: 19,
+  verse: 10,
+
+  reference: "Luke 19:10",
+
+  quote: "For the Son of man is come to seek and to save that which was lost.",
+
+  exposition: [
+    "I came into the world with a clear purpose: to seek and to save that which was lost. I did not come merely to speak about salvation from a distance; I came to seek people where they were and bring them back to God.",
+
+    "When you are lost, I do not abandon you. I seek you. Your distance from God does not make you invisible to Me. I know where you are, and My desire is to restore you to the purpose for which you were created.",
+
+    "I came to save, not merely to condemn. I confront sin because it separates you from God, but My mission is to rescue and restore. When you turn toward Me, you are responding to the very purpose for which I came.",
+
+    "Do not measure your worth by how far you have wandered. Zacchaeus was considered lost by others, yet I sought him and brought salvation to his house. I see beyond the judgment of people and call the lost back to Me.",
+
+    "Let My mission become your understanding of My heart. I seek the lost, I save the lost, and I restore the lost. If you belong to Me, do not look away from those who are far from God. Let My love move you to seek them and point them toward Me."
+  ],
+
+  liveItToday: [
+    "Remember that I came to seek and save those who are lost, including you.",
+    "Do not allow your past or distance from God to make you believe that I have abandoned you.",
+    "Look for someone who is spiritually lost today and let My love move you to reach out to them."
+  ]
+},
+  {
+  id: "matthew-25-40",
+
+  book: "matthew",
+  chapter: 25,
+  verse: 40,
+
+  reference: "Matthew 25:40",
+
+  quote: "Verily I say unto you, Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me.",
+
+  exposition: [
+    "I want you to understand that your love for Me is revealed in the way you treat people who may seem insignificant, forgotten, or overlooked. When you serve one of the least of My brethren, I regard that act of love as being done unto Me.",
+
+    "Do not measure the value of your service by the position or importance of the person you are helping. The hungry, the thirsty, the stranger, the naked, the sick, and the imprisoned may not be able to repay you, but I see what you do for them. Nothing done in genuine love escapes My notice.",
+
+    "I am teaching you to look beyond appearances. You may think you are simply helping another person, but your compassion toward them becomes an expression of your love toward Me. The way you respond to human need reveals what is taking place within your heart.",
+
+    "Do not wait for a great opportunity before you show My love. Pay attention to the person in front of you. A meal, a drink, a welcome, clothing, a visit, or simple compassion can become an act of worship when it is given from a heart that loves Me.",
+
+    "Let My words change the way you see people. When you serve those who are overlooked, do not think that your service is small. I see it, I receive it, and I identify Myself with the love you show to them. Serve others with the understanding that your love reaches Me."
+  ],
+
+  liveItToday: [
+    "Look for someone who is overlooked and show them My love through a practical act of kindness.",
+    "Do not measure the importance of your service by the status of the person you serve.",
+    "When you help someone in genuine need, remember that you are serving Me."
+  ]
+},
+  {
+  id: "matthew-6-34",
+
+  book: "matthew",
+  chapter: 6,
+  verse: 34,
+
+  reference: "Matthew 6:34",
+
+  quote: "Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.",
+
+  exposition: [
+    "I do not want tomorrow's troubles to steal the grace I have given you for today. Tomorrow has its own concerns, but you have not been given tomorrow's strength today. I am calling you to trust Me with the future while faithfully living the day that is before you.",
+
+    "Worry often carries you into a future that has not yet arrived. You imagine what may happen and allow fear to make you suffer before the trouble even comes. But I am already Lord over the tomorrow you cannot see. You can place the future in My hands and give your attention to today's responsibilities.",
+
+    "This does not mean that you should be careless or refuse to plan. It means that planning must not become anxiety, and preparation must not become fear. Do what wisdom requires today, then trust Me with what tomorrow will bring.",
+
+    "Every day will have its own challenges. I know them before they come, and I know the strength you will need when they arrive. You do not have to solve tomorrow today. Walk with Me one day at a time, trusting that My grace will meet you where you are.",
+
+    "So release tomorrow from your anxious heart. Receive today as the place where I have called you to live, obey, work, love, and trust. Let tomorrow remain in My hands, and let your faithfulness today be enough."
+  ],
+
+  liveItToday: [
+    "Give today's responsibilities your attention instead of carrying tomorrow's troubles in your heart.",
+    "Plan wisely, but refuse to let your plans become anxiety about what has not yet happened.",
+    "Trust Me with tomorrow and faithfully walk with Me through today."
+  ]
+},
+  {
+  id: "john-13-34",
+
+  book: "john",
+  chapter: 13,
+  verse: 34,
+
+  reference: "John 13:34",
+
+  quote: "A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another.",
+
+  exposition: [
+    "I give you a new commandment: love one another. I am not asking you to love only when people are easy to love or when they treat you well. I am calling you to let My love become the pattern by which you treat one another.",
+
+    "Look at the way I have loved you. My love is not merely spoken; it is demonstrated through sacrifice, patience, compassion, forgiveness, and service. When you love as I have loved you, your life begins to reveal My character to the people around you.",
+
+    "Do not make your love dependent on what another person deserves in your eyes. You may encounter people who disappoint you, hurt you, or disagree with you. Still, I call you to choose love rather than hatred, kindness rather than cruelty, and forgiveness rather than revenge.",
+
+    "This commandment begins with those around you. Your family, friends, fellow believers, neighbours, coworkers, and even those who are difficult for you to understand are opportunities to demonstrate My love. Let your words, actions, patience, and willingness to serve show that you belong to Me.",
+
+    "Love one another as I have loved you. This is more than a feeling; it is a way of life. When My love governs your relationships, people can see something of Me through you. Let the love you have received from Me become the love you freely give to others."
+  ],
+
+  liveItToday: [
+    "Choose one person today and deliberately show them My love through your words or actions.",
+    "When someone disappoints you, respond with the patience and grace I have shown you.",
+    "Let your treatment of others reveal that My love is living and working in you."
+  ]
+},
+  {
+  id: "john-10-27",
+
+  book: "john",
+  chapter: 10,
+  verse: 27,
+
+  reference: "John 10:27",
+
+  quote: "My sheep hear my voice, and I know them, and they follow me.",
+
+  exposition: [
+    "My sheep hear My voice. I want you to know Me well enough to recognize when I speak and to distinguish My voice from the many voices competing for your attention. My voice leads you toward truth, obedience, peace, and life.",
+
+    "I know My sheep personally. You are not an unknown face among a crowd to Me. I know your heart, your struggles, your desires, and your journey. My knowledge of you is not a reason to hide from Me; it is an invitation to trust Me completely.",
+
+    "Hearing My voice is not enough if you refuse to follow Me. My sheep listen and follow. When I lead you, I am calling you into a life of obedience, not merely giving you information. Let your hearing become action and let your faith become a daily walk with Me.",
+
+    "There will be many voices telling you where to go, what to value, and whom to become. Do not let every voice become your guide. Stay close to Me through My Word, prayer, and obedience, and learn to recognize the direction that agrees with My character and truth.",
+
+    "I know you, I speak to you, and I lead you. Your security is not found in knowing everything about tomorrow but in knowing the Shepherd who goes before you. Hear My voice, trust My leading, and follow Me one step at a time."
+  ],
+
+  liveItToday: [
+    "Make time today to listen to Me through My Word and prayer.",
+    "When many voices compete for your attention, choose to follow My truth.",
+    "Do not stop at hearing My voice; respond by obeying and following Me."
+  ]
+},
+  {
+  id: "john-3-14-15",
+
+  book: "john",
+  chapter: 3,
+  verse: 14,
+
+  reference: "John 3:14-15",
+
+  quote: "And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up: That whosoever believeth in him should not perish, but have eternal life.",
+
+  exposition: [
+    "As Moses lifted up the serpent in the wilderness, so I, the Son of man, must be lifted up. My lifting up points to the cross, where I would give My life so that those who believe in Me could receive life instead of perishing.",
+
+    "The people bitten by the serpents could not save themselves by their own strength. They had to look at what God had provided. In the same way, I am the provision of God for the sinner. I call you to look to Me in faith rather than trusting in your own goodness or ability to save yourself.",
+
+    "My death on the cross was not an accident or a defeat. I willingly gave Myself according to the purpose of God. I was lifted up so that the way to salvation could be opened to everyone who believes in Me.",
+
+    "The promise is for whoever believes. You do not earn eternal life by your status, achievements, or religious performance. Believe in Me. Look to Me, trust Me, and receive the life that I came to give.",
+
+    "Do not turn away from the provision God has placed before you. I was lifted up so that you might look to Me and live. Eternal life is found in Me, and My invitation reaches every person who will believe."
+  ],
+
+  liveItToday: [
+    "When you feel unable to save yourself, look to Me and trust what I have done for you.",
+    "Do not place your confidence in your own goodness; place your faith in Me.",
+    "Keep your eyes on Me today, remembering that I was lifted up so that you might have eternal life."
+  ]
 }
-
-
 
 ]
