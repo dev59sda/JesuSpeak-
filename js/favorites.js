@@ -243,7 +243,7 @@ function viewFavorites() {
 
             html += `
 
-                <div class="feature-card">
+                <div class="feature-card" onclick="openFavoriteDigest(${index})" style="cursor:pointer" title="Open Digest">
 
                     <div class="feature-content">
 
@@ -258,7 +258,7 @@ function viewFavorites() {
                     </div>
 
                     <button
-                        onclick="removeFavorite(${index})">
+                        onclick="event.stopPropagation(); removeFavorite(${index})">
 
                         Remove
 
@@ -308,6 +308,29 @@ function formatReference(reference) {
 
 }
 
+
+
+/*====================================
+ OPEN FAVORITE IN DAILY DIGEST - SAME ID
+====================================*/
+
+function openFavoriteDigest(index) {
+    var favorites = getFavorites();
+    var item = favorites[index];
+    if (!item || !item.id) {
+        alert("This favorite has no Digest.");
+        return;
+    }
+    // DO NOT touch dailyQuote - Today Saying must stay same
+    // Save Favorite in its OWN key for Digest page
+    localStorage.setItem("js_favoriteDigest", JSON.stringify(item));
+
+    // Clear old digest so Digest page loads fresh from this Favorite ID
+    localStorage.removeItem("js_currentDigest");
+
+    window.location.href = "digest.html";
+}
+window.openFavoriteDigest = openFavoriteDigest;
 
 /*====================================
  REMOVE FAVORITE

@@ -328,6 +328,7 @@ OPEN TODAY'S DIGEST
 ====================================*/
 
 function openTodaysDigest() {
+    try { localStorage.removeItem("js_favoriteDigest"); } catch(e) {}
 
     if (!currentQuote) {
 

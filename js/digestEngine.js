@@ -25,6 +25,13 @@ function getTodayDailyScripture() {
 
     try {
 
+        // FAVORITE FIRST - if user tapped a Favorite, use that one, do NOT touch dailyQuote
+        const favQuote = localStorage.getItem("js_favoriteDigest");
+        if (favQuote) {
+            const fav = JSON.parse(favQuote);
+            if (fav && fav.reference) return fav;
+        }
+
         const savedQuote =
             localStorage.getItem("dailyQuote");
 

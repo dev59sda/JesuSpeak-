@@ -1284,6 +1284,316 @@ const jesusDigests = [
     "Do not place your confidence in your own goodness; place your faith in Me.",
     "Keep your eyes on Me today, remembering that I was lifted up so that you might have eternal life."
   ]
+},
+  {
+  id: "matthew-10-32",
+
+  book: "matthew",
+  chapter: 10,
+  verse: 32,
+
+  reference: "Matthew 10:32",
+
+  quote: "Whosoever therefore shall confess me before men, him will I confess also before my Father which is in heaven.",
+
+  exposition: [
+    "I want you to understand that following Me is not something to hide. Whoever openly acknowledges Me before others, I will acknowledge before My Father who is in heaven. Your relationship with Me is meant to be lived openly, not kept secret because of fear or shame.",
+
+    "There will be moments when it is easier to remain silent. You may wonder what people will think of you or whether they will accept your faith. But I call you to stand with Me even when doing so requires courage. Your confession of Me is a declaration that you belong to Me.",
+
+    "To confess Me is more than simply speaking My name. Let your words and your life agree. Let your character, choices, compassion, obedience, and faithfulness show that I am your Lord. A genuine confession of Me should influence the way you live.",
+
+    "Do not allow fear of people to become greater than your love for Me. I know the pressure you may face, and I call you to remain faithful. When you acknowledge Me sincerely, you are not standing alone; you are standing in relationship with Me before the Father.",
+
+    "Choose Me openly today. Let your faith be visible through both your words and your actions. Do not be ashamed of belonging to Me, because I will not be ashamed to acknowledge those who confess Me before others."
+  ],
+
+  liveItToday: [
+    "Do not hide your faith in Me because of fear of what others may think.",
+    "Let your words and actions openly show that you belong to Me.",
+    "When you have an opportunity to acknowledge Me, choose courage and faithfulness."
+  ]
+},
+  {
+  id: "luke-16-10",
+
+  book: "luke",
+  chapter: 16,
+  verse: 10,
+
+  reference: "Luke 16:10",
+
+  quote: "He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much.",
+
+  exposition: [
+    "I want you to understand that faithfulness is revealed in the small things. The way you handle what may appear insignificant to you reveals the character of your heart. Do not despise small responsibilities simply because they seem unimportant.",
+
+    "You may desire greater opportunities, greater responsibilities, or greater influence, but begin by being faithful with what is already in your hands. I see the things others may overlook. Your quiet obedience matters to Me even when nobody applauds you.",
+
+    "Do not think that you can be careless with little things and suddenly become faithful when something greater is placed before you. Faithfulness is built through daily choices. What you repeatedly do in small matters prepares you for greater responsibilities.",
+
+    "The same principle applies to dishonesty and unfaithfulness. If you allow yourself to compromise in matters you consider small, your heart becomes accustomed to compromise. Guard your integrity even when you believe no one is watching, because I see what is hidden.",
+
+    "Be faithful today with what I have placed in your hands. Give your best attention to the small responsibility, the simple task, the person before you, and the opportunity you have now. Do not wait for something greater before you become faithful."
+  ],
+
+  liveItToday: [
+    "Be faithful with the small responsibility that is in your hands today.",
+    "Do what is right even when the matter seems too small for anyone to notice.",
+    "Do not wait for greater opportunities; show Me your faithfulness in what you have now."
+  ]
+},
+  {
+  id: "matthew-5-7",
+
+  book: "matthew",
+  chapter: 5,
+  verse: 7,
+
+  reference: "Matthew 5:7",
+
+  quote: "Blessed are the merciful: for they shall obtain mercy.",
+
+  exposition: [
+    "I call you to be merciful because mercy reflects the heart of God. When you see someone who has failed, suffered, or fallen into difficulty, do not be quick to condemn. Let compassion move you to respond with kindness.",
+
+    "Mercy does not mean pretending that wrong is right. It means choosing compassion instead of cruelty. You can recognize what is wrong while still treating the person who has done wrong with dignity, patience, and a desire for restoration.",
+
+    "Remember how much mercy you have received from God. You stand in need of His forgiveness and compassion every day. Because you have received mercy, do not become harsh toward others when they need mercy themselves.",
+
+    "There will be moments when you have the opportunity to punish with your words, expose another person's weakness, or remind them repeatedly of their failure. Instead, ask yourself how you can show mercy. Sometimes the greatest expression of strength is choosing compassion when you have the opportunity to condemn.",
+
+    "Be merciful today. Let your words, decisions, forgiveness, and treatment of others reveal the mercy you have received from God. As you extend mercy to others, you will also experience the blessing of living in the atmosphere of God's mercy."
+  ],
+
+  liveItToday: [
+    "When someone fails today, choose compassion before condemnation.",
+    "Correct what is wrong without treating the person with cruelty or contempt.",
+    "Remember the mercy you have received from God and extend that mercy to someone who needs it."
+  ]
+},
+  {
+  id: "luke-22-42",
+
+  book: "luke",
+  chapter: 22,
+  verse: 42,
+
+  reference: "Luke 22:42",
+
+  quote: "Father, if thou be willing, remove this cup from me: nevertheless not my will, but thine, be done.",
+
+  exposition: [
+    "In the garden, I brought My deepest anguish before the Father. I did not hide My pain or pretend that the suffering ahead was easy. I showed you that you can bring your deepest fears and struggles honestly before God.",
+
+    "I asked the Father if the cup could be removed from Me, yet I surrendered My will to His. My prayer teaches you that genuine faith does not mean that you never desire a different outcome. Faith means trusting God enough to surrender your desire to His greater purpose.",
+
+    "There are times when you will pray for a difficult situation to change, and there is nothing wrong with bringing that request to God. But after you have asked, learn to say, 'Not my will, but thine, be done.' Surrender is not defeat; it is an act of trust.",
+
+    "The Father's will required Me to walk through suffering that I would have preferred to avoid. Yet I remained obedient. When following God becomes difficult, do not assume that difficulty means He has abandoned you. Sometimes obedience requires you to trust Him beyond what you can understand.",
+
+    "When you face your own 'cup' today, bring it honestly to God, but do not hold tightly to your preferred outcome. Trust Him with your life, your future, and your circumstances. Let your prayer become an expression of complete surrender: not my will, but Yours, be done."
+  ],
+
+  liveItToday: [
+    "Bring your deepest fears and desires honestly before God in prayer.",
+    "After asking God for what you desire, surrender the outcome to His wisdom and will.",
+    "When obedience becomes difficult, remember that trusting God is more important than controlling the outcome."
+  ]
+},
+  {
+  id: "matthew-18-20",
+
+  book: "matthew",
+  chapter: 18,
+  verse: 20,
+
+  reference: "Matthew 18:20",
+
+  quote: "For where two or three are gathered together in my name, there am I in the midst of them.",
+
+  exposition: [
+    "I want you to understand the value of gathering together in My name. When you come together with a sincere desire to honor Me, you are not gathering merely as a group of people. I am present in your midst.",
+
+    "My presence is not limited to large gatherings or impressive places. Even when only two or three gather in My name, I am there. Do not measure the importance of your fellowship by the size of the crowd. What matters is that you gather with hearts turned toward Me.",
+
+    "When you gather in My name, let Me be more than a name you mention. Gather with faith, love, humility, and a genuine desire to follow Me. Let your conversations, prayers, decisions, and relationships reflect My character.",
+
+    "My presence among you should change the way you treat one another. Do not gather while holding bitterness, pride, or division in your hearts. Seek peace, forgiveness, unity, and love, because those who gather in My name are called to represent Me to one another.",
+
+    "Never think that your small gathering is insignificant. If you come together sincerely in My name, I am with you. Gather with confidence, pray together, encourage one another, and remember that My presence is the greatest reason to come together."
+  ],
+
+  liveItToday: [
+    "When you gather with other believers, consciously make Me the center of your fellowship.",
+    "Do not despise a small gathering; I am present even when only two or three gather in My name.",
+    "Let My presence among you produce love, unity, prayer, encouragement, and peace."
+  ]
+},
+  {
+  "id": "luke-11-28",
+  "book": "luke",
+  "chapter": 11,
+  "verse": 28,
+  "reference": "Luke 11:28",
+  "quote": "Blessed rather are those who hear the word of God and keep it.",
+  "exposition": [
+    "You are blessed not merely by hearing My words, but by welcoming them and allowing them to shape the way you live. Let My truth take root in your heart and guide your choices.",
+    "The world offers many voices, but My word remains a steady light. Return to it when you feel uncertain, and let it remind you of what is true and good.",
+    "Obedience is not about earning My love. It is a response to the love and grace I have already given you. Walk with Me, trusting that My ways lead to life.",
+    "Some steps of faith may feel difficult or unclear. Ask Me for wisdom, then follow what you understand today. I will be with you as you continue.",
+    "Hold My word close, live it with humility, and let your life reflect the hope you have received."
+  ],
+  "liveItToday": [
+    "Choose one verse from Scripture to carry with you today.",
+    "Consider how that truth can shape one decision or conversation.",
+    "Take one practical step to live out what you have heard."
+  ]
+},
+  {
+  id: "matthew-5-9",
+
+  book: "matthew",
+  chapter: 5,
+  verse: 9,
+
+  reference: "Matthew 5:9",
+
+  quote: "Blessed are the peacemakers: for they shall be called the children of God.",
+
+  exposition: [
+    "I call you to be a peacemaker because peace reflects the character of My Father. Do not be someone who creates division, spreads hostility, or delights in conflict. Let your presence bring understanding, reconciliation, and hope wherever there is disagreement.",
+
+    "Making peace requires more than wishing that people would stop fighting. It requires the courage to listen, the humility to admit when you are wrong, and the wisdom to speak words that heal rather than wound. Sometimes you must take the first step toward reconciliation, even when your pride tells you to wait for the other person.",
+
+    "Do not confuse peace with pretending that wrongdoing does not exist. True peace does not depend on hiding the truth or allowing injustice to continue. Speak the truth with love, pursue what is right, and seek restoration without hatred or revenge.",
+
+    "You cannot force everyone to agree with you, and you cannot control every conflict around you. But you can choose how you respond. Refuse to fuel arguments with gossip, insults, bitterness, or careless words. Where you cannot bring agreement, do not become another source of hostility.",
+
+    "When you make peace, you reflect the heart of your heavenly Father. Let people see His character in the way you handle disagreements, forgive offences, and treat those who oppose you. Do not merely pray for peace; become an instrument through which peace can reach others."
+  ],
+
+  liveItToday: [
+    "Where there is conflict, choose words that encourage understanding instead of increasing hostility.",
+    "Be humble enough to admit your mistakes and take a sincere step toward reconciliation.",
+    "Stand for truth and what is right, but refuse to let hatred, revenge, or bitterness control your response."
+  ]
+},
+  {
+  id: "matthew-9-37",
+
+  book: "matthew",
+  chapter: 9,
+  verse: 37,
+
+  reference: "Matthew 9:37",
+
+  quote: "Then saith he unto his disciples, The harvest truly is plenteous, but the labourers are few;",
+
+  exposition: [
+    "I want you to see the great harvest before you. There are many people who need the truth of God's kingdom, the hope of salvation, and the guidance of My Word. The need is great, yet there are too few willing to give themselves to the work of reaching them. Do not allow the greatness of the need to make you indifferent; let it awaken your heart to the purpose of God.",
+
+    "When I looked upon the multitudes, I saw people who were faint and scattered, as sheep without a shepherd. I saw their confusion, their suffering, and their need for spiritual direction. Learn to see people as I see them. Behind the appearance of confidence, success, or indifference, there may be a heart searching for truth and longing for hope.",
+
+    "The harvest is not gathered by observation alone; labourers must be willing to work. You cannot fulfil the purpose of sharing My truth by merely admiring the mission or waiting for someone else to begin. I can use your voice to teach, your hands to serve, your wisdom to guide, and your life to demonstrate the reality of My words.",
+
+    "Do not believe that only those who stand before great crowds can make a difference. One person who receives the truth through your witness may influence another, and that person may reach many more. Be faithful with the opportunities before you. The value of your labour is not measured only by how many people see it, but by your faithfulness to the work God has placed in your hands.",
+
+    "Look upon the harvest with compassion, not indifference. Let the need of people move you beyond words into faithful service. The world does not merely need more observers of the work; it needs willing labourers who will teach the truth, show My love, and help people find their way to God. Make yourself available for that work."
+  ],
+
+  liveItToday: [
+    "Ask God to help you see people who need His truth, love, and spiritual guidance.",
+    "Use your gifts and opportunities to reach someone instead of waiting for others to do the work.",
+    "Be a faithful labourer in the harvest, even when your contribution seems small or goes unnoticed."
+  ]
+},
+  {
+  id: "mark-10-45",
+
+  book: "mark",
+  chapter: 10,
+  verse: 45,
+
+  reference: "Mark 10:45",
+
+  quote: "For even the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.",
+
+  exposition: [
+    "I did not come into the world to demand that people serve Me, but to serve and give My life for the salvation of many. I came with a heart of humility, not self-importance. I want you to understand that true greatness in God's kingdom is not measured by how many people serve you, but by how willingly you serve others.",
+
+    "The world often measures greatness by position, authority, recognition, and power. But I showed you a different way. Though I am the Son of man, I chose to serve. Do not allow the desire for recognition to become greater than your desire to be useful in the hands of God.",
+
+    "Serving others does not make you less valuable. It reveals the strength of a heart that is not controlled by pride. Be willing to help, encourage, teach, give, and care, even when there is no applause or reward. What matters is not how important people consider you, but whether your life reflects the love and humility I have demonstrated.",
+
+    "My service went beyond ordinary acts of kindness. I gave My life as a ransom for many. Through My sacrifice, I paid the price for the redemption of sinners. Never forget that your salvation rests upon what I have done for you, not upon what you could ever accomplish for yourself.",
+
+    "Let My example redefine your understanding of greatness. Do not live merely to be noticed, obeyed, or celebrated. Live to serve God and become a blessing to others. When humility governs your heart and love directs your actions, your life begins to reflect the purpose for which I came."
+  ],
+
+  liveItToday: [
+    "Choose to serve someone today without expecting recognition or repayment.",
+    "Do not measure your importance by your position; measure your usefulness by your willingness to serve.",
+    "Remember that I gave My life as a ransom for many, and let My sacrifice shape the way you love and serve others."
+  ]
+},
+  {
+  id: "john-17-17",
+
+  book: "john",
+  chapter: 17,
+  verse: 17,
+
+  reference: "John 17:17",
+
+  quote: "Sanctify them through thy truth: thy word is truth.",
+
+  exposition: [
+    "I prayed to the Father that My disciples would be sanctified through the truth. I want you to understand that God's truth is not merely information to be collected; it is the power that sets your life apart for His purpose. Let His Word shape your thoughts, attitudes, decisions, and conduct.",
+
+    "You live in a world filled with competing opinions, changing values, and voices that can lead you away from the truth. Do not allow the world to become the standard by which you determine what is right. My Father has given you His Word as a reliable foundation. Build your life upon it, even when it challenges what you would naturally prefer.",
+
+    "Sanctification is more than appearing religious before people. It involves the transformation of your inner life and your daily conduct. As you receive and obey God's truth, your character is shaped, your desires are corrected, and your life becomes increasingly devoted to Him.",
+
+    "Do not read My Word merely to gain knowledge or win arguments. Read it with a willing heart. Allow it to correct your mistakes, expose what is wrong, strengthen what is weak, and guide you into obedience. Truth that you refuse to practise cannot produce the transformation God desires in your life.",
+
+    "Let God's Word remain your standard. When confusion comes, return to the truth. When temptation comes, stand upon the truth. When decisions confront you, allow the truth to guide you. My Father desires a people whose lives are shaped by His Word and devoted to His purpose."
+  ],
+
+  liveItToday: [
+    "Read God's Word today with a willingness to obey, not merely to gain knowledge.",
+    "Test the opinions and influences around you against the truth of Scripture.",
+    "Allow God's Word to correct your attitudes, guide your decisions, and transform your daily conduct."
+  ]
+},
+  {
+  id: "john-7-6",
+
+  book: "john",
+  chapter: 7,
+  verse: 6,
+
+  reference: "John 7:6",
+
+  quote: "Then Jesus said unto them, My time is not yet come: but your time is alway ready.",
+
+  exposition: [
+    "I want you to understand that My life and ministry were guided by the Father's appointed time. I did not allow pressure from people to determine My actions. I knew when to move, when to wait, and when to speak because I remained committed to the Father's purpose. Learn that not every opportunity requires immediate action.",
+
+    "My brothers wanted Me to go to Judaea and make Myself known publicly, but they did not understand the timing of My mission. They looked at the opportunity from a human perspective, but I understood the Father's purpose. Do not allow the expectations of others to push you into decisions that are not guided by God's wisdom.",
+
+    "There is a difference between being ready to act and being prepared for the right moment. You may desire something good and still need to wait. Waiting does not necessarily mean that you have been forgotten or rejected. Sometimes patience protects you from moving ahead of God's direction.",
+
+    "Do not compare your journey with the progress of others. Their season may not be your season, and their opportunities may not be your assignment. If you spend your life responding to other people's expectations, you may lose sight of the purpose God has placed before you.",
+
+    "Remain faithful while you wait for the right time. Prepare your heart, develop your gifts, and continue doing what is right. Do not force doors open through impatience or fear of missing out. Trust the Father's wisdom and move when the time and purpose are right."
+  ],
+
+  liveItToday: [
+    "Do not allow people's pressure or expectations to dictate your decisions.",
+    "Use your waiting season to prepare, grow, and remain faithful to God.",
+    "Resist the temptation to force an opportunity; seek God's wisdom for the right time to act."
+  ]
 }
 
 ]

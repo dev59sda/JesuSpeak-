@@ -23,7 +23,7 @@
     <header class="header">
 
         <button class="icon-btn back-btn"
-                onclick="history.back()">
+                onclick="goBackFromDigest()">
             ←
         </button>
 
@@ -238,5 +238,13 @@ function saveDigestToFavorites() {
 }
 </script>
 
+
+<script>
+function goBackFromDigest() {
+    localStorage.removeItem('js_favoriteDigest');
+    localStorage.removeItem('js_currentDigest');
+    history.back();
+}
+</script>
 </body>
 </html>
